@@ -441,7 +441,7 @@
             "id": "fixed-times",
             "q": "Mik azok a fix időpontok?",
             "a": [
-              "Az ismétlődő időpontokat – például tanórákat, műszakokat vagy fogadóórákat – elég egyszer felvenned: feladat, a hét napjai, kezdés és vége, minden héten vagy kéthetente, egy általad választott naptól, és ha szeretnéd, záró dátummal. Amint egy időpont lejárt, a SimpleTime magától bejegyzi – minden készüléken, ahol megnyitod a SimpleTime-ot, mégis csak egyszer; legfeljebb 31 napra visszamenőleg pótol. Te már csak azt méred, ami ezen felül jön; a Beállítások › Mérés › Fix időpontok alatt találod, Pro nélkül is."
+              "Az ismétlődő időpontokat – például tanórákat, műszakokat vagy fogadóórákat – elég egyszer felvenned: feladat, a hét napjai, kezdés és vége, minden héten vagy kéthetente, egy általad választott naptól, és ha szeretnéd, záró dátummal. Amint egy időpont lejárt, a SimpleTime magától bejegyzi – minden készüléken, ahol megnyitod a SimpleTime-ot, mégis csak egyszer; magától legfeljebb 31 napra visszamenőleg pótol. Ha az első nap a múltban van, mentéskor az azóta eltelt napok is bekerülnek, legfeljebb egy évre visszamenőleg. Te már csak azt méred, ami ezen felül jön; a Beállítások › Mérés › Fix időpontok alatt találod, Pro nélkül is."
             ]
           },
           {

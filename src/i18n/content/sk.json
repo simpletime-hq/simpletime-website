@@ -441,7 +441,7 @@
             "id": "fixed-times",
             "q": "Čo sú pevné časy?",
             "a": [
-              "Opakujúce sa časy, ako napríklad vyučovanie, pracovné zmeny alebo konzultačné hodiny, zadáš raz: úlohu, dni v týždni, začiatok a koniec, každý týždeň alebo každý druhý týždeň, od dňa, ktorý si zvolíš, a ak chceš, aj s dátumom konca. Hneď ako čas uplynie, SimpleTime ho automaticky zapíše ako záznam – na každom zariadení, kde SimpleTime otvoríš, a predsa len raz; spätne doplní najviac 31 dní. Ty už zaznamenávaš len to, čo pribudne navyše; nájdeš to v časti Nastavenia › Zaznamenávanie › Pevné časy a Pro na to nepotrebuješ."
+              "Opakujúce sa časy, ako napríklad vyučovanie, pracovné zmeny alebo konzultačné hodiny, zadáš raz: úlohu, dni v týždni, začiatok a koniec, každý týždeň alebo každý druhý týždeň, od dňa, ktorý si zvolíš, a ak chceš, aj s dátumom konca. Hneď ako čas uplynie, SimpleTime ho automaticky zapíše ako záznam – na každom zariadení, kde SimpleTime otvoríš, a predsa len raz; sám spätne doplní najviac 31 dní. Ak je prvý deň v minulosti, dni odvtedy pribudnú pri uložení, až rok dozadu. Ty už zaznamenávaš len to, čo pribudne navyše; nájdeš to v časti Nastavenia › Zaznamenávanie › Pevné časy a Pro na to nepotrebuješ."
             ]
           },
           {

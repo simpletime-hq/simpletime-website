@@ -441,7 +441,7 @@
             "id": "fixed-times",
             "q": "Sabit saatler nedir?",
             "a": [
-              "Dersler, vardiyalar ya da görüşme saatleri gibi tekrarlanan zamanları bir kez oluşturursun: görev, haftanın günleri, başlangıç ve bitiş, her hafta ya da iki haftada bir, seçtiğin bir günden itibaren ve istersen bir bitiş tarihiyle. Bir zaman sona erer ermez SimpleTime onu kendiliğinden kayıt olarak ekler – SimpleTime’ı açtığın her cihazda ve yine de yalnızca bir kez; kaçırılanlar en fazla 31 gün geriye kadar eklenir. Sen yalnızca fazladan olanları kaydedersin; bunu Pro gerekmeden Ayarlar › Takip › Sabit saatler bölümünde bulursun."
+              "Dersler, vardiyalar ya da görüşme saatleri gibi tekrarlanan zamanları bir kez oluşturursun: görev, haftanın günleri, başlangıç ve bitiş, her hafta ya da iki haftada bir, seçtiğin bir günden itibaren ve istersen bir bitiş tarihiyle. Bir zaman sona erer ermez SimpleTime onu kendiliğinden kayıt olarak ekler – SimpleTime’ı açtığın her cihazda ve yine de yalnızca bir kez; kaçırılanlar kendiliğinden en fazla 31 gün geriye kadar eklenir. İlk gün geçmişteyse, o günden bu yana geçen günler kaydettiğinde bir yıl geriye kadar eklenir. Sen yalnızca fazladan olanları kaydedersin; bunu Pro gerekmeden Ayarlar › Takip › Sabit saatler bölümünde bulursun."
             ]
           },
           {

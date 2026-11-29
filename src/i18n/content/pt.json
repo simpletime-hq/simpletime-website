@@ -441,7 +441,7 @@
             "id": "fixed-times",
             "q": "O que são os horários fixos?",
             "a": [
-              "Os horários que se repetem, como aulas, turnos ou horas de atendimento, cria-os uma só vez: tarefa, dias da semana, início e fim, todas as semanas ou de duas em duas semanas, a partir de um dia à sua escolha e, se quiser, com data de fim. Assim que um horário termina, o SimpleTime acrescenta-o sozinho como registo – em todos os dispositivos em que abrir o SimpleTime, e mesmo assim apenas uma vez; recupera no máximo os últimos 31 dias. Passa a registar apenas o que vier a mais; encontra-os em Definições › Registo › Horários fixos, sem Pro."
+              "Os horários que se repetem, como aulas, turnos ou horas de atendimento, cria-os uma só vez: tarefa, dias da semana, início e fim, todas as semanas ou de duas em duas semanas, a partir de um dia à sua escolha e, se quiser, com data de fim. Assim que um horário termina, o SimpleTime acrescenta-o sozinho como registo – em todos os dispositivos em que abrir o SimpleTime, e mesmo assim apenas uma vez; por si só recupera no máximo os últimos 31 dias. Se o primeiro dia estiver no passado, os dias desde então são acrescentados ao guardar, até um ano para trás. Passa a registar apenas o que vier a mais; encontra-os em Definições › Registo › Horários fixos, sem Pro."
             ]
           },
           {

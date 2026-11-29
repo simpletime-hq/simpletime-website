@@ -441,7 +441,7 @@
             "id": "fixed-times",
             "q": "Que sont les horaires fixes ?",
             "a": [
-              "Les horaires récurrents comme des cours, des créneaux de travail ou des heures de permanence se créent une seule fois : tâche, jours de la semaine, début et fin, toutes les semaines ou une semaine sur deux, à partir du jour de votre choix et avec une date de fin si vous le souhaitez. Dès qu’un horaire est passé, SimpleTime l’ajoute de lui-même comme entrée – sur chaque appareil où vous ouvrez SimpleTime, et pourtant une seule fois ; il ne rattrape pas plus de 31 jours en arrière. Vous ne suivez plus que ce qui vient s’y ajouter ; vous les trouverez dans Paramètres › Suivi › Horaires fixes, sans Pro."
+              "Les horaires récurrents comme des cours, des créneaux de travail ou des heures de permanence se créent une seule fois : tâche, jours de la semaine, début et fin, toutes les semaines ou une semaine sur deux, à partir du jour de votre choix et avec une date de fin si vous le souhaitez. Dès qu’un horaire est passé, SimpleTime l’ajoute de lui-même comme entrée – sur chaque appareil où vous ouvrez SimpleTime, et pourtant une seule fois ; de lui-même, il ne rattrape pas plus de 31 jours en arrière. Si le premier jour est dans le passé, les jours écoulés depuis sont ajoutés à l’enregistrement, jusqu’à un an en arrière. Vous ne suivez plus que ce qui vient s’y ajouter ; vous les trouverez dans Paramètres › Suivi › Horaires fixes, sans Pro."
             ]
           },
           {

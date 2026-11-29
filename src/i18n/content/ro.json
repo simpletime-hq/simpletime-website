@@ -441,7 +441,7 @@
             "id": "fixed-times",
             "q": "Ce sunt intervalele fixe?",
             "a": [
-              "Intervalele care se repetă, precum cursuri, ture sau ore de consultații, le creezi o singură dată: activitatea, zilele săptămânii, începutul și sfârșitul, în fiecare săptămână sau o dată la două săptămâni, de la o zi aleasă de tine și, dacă vrei, cu o dată de încheiere. Imediat ce un interval s-a terminat, SimpleTime îl trece singură ca înregistrare – pe fiecare dispozitiv pe care deschizi SimpleTime și totuși o singură dată; recuperează cel mult 31 de zile în urmă. Tu înregistrezi doar ce vine în plus; găsești funcția în Setări › Înregistrare › Intervale fixe, fără Pro."
+              "Intervalele care se repetă, precum cursuri, ture sau ore de consultații, le creezi o singură dată: activitatea, zilele săptămânii, începutul și sfârșitul, în fiecare săptămână sau o dată la două săptămâni, de la o zi aleasă de tine și, dacă vrei, cu o dată de încheiere. Imediat ce un interval s-a terminat, SimpleTime îl trece singură ca înregistrare – pe fiecare dispozitiv pe care deschizi SimpleTime și totuși o singură dată; de la sine recuperează cel mult 31 de zile în urmă. Dacă prima zi e în trecut, zilele de atunci încoace se adaugă la salvare, până la un an în urmă. Tu înregistrezi doar ce vine în plus; găsești funcția în Setări › Înregistrare › Intervale fixe, fără Pro."
             ]
           },
           {

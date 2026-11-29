@@ -441,7 +441,7 @@
             "id": "fixed-times",
             "q": "Apa itu jadwal tetap?",
             "a": [
-              "Waktu yang berulang seperti kelas, shift, atau jam konsultasi cukup diatur sekali: tugas, hari dalam seminggu, waktu mulai dan selesai, setiap minggu atau dua minggu sekali, mulai dari hari pilihan Anda, dan dengan tanggal berakhir jika Anda mau. Begitu suatu jadwal berlalu, SimpleTime mencatatnya sendiri – di setiap perangkat tempat Anda membuka SimpleTime, namun tetap hanya sekali; jadwal yang terlewat dicatat susulan paling jauh 31 hari ke belakang. Anda tinggal mencatat tambahannya; fitur ini ada di Pengaturan › Pencatatan › Jadwal tetap, tanpa perlu Pro."
+              "Waktu yang berulang seperti kelas, shift, atau jam konsultasi cukup diatur sekali: tugas, hari dalam seminggu, waktu mulai dan selesai, setiap minggu atau dua minggu sekali, mulai dari hari pilihan Anda, dan dengan tanggal berakhir jika Anda mau. Begitu suatu jadwal berlalu, SimpleTime mencatatnya sendiri – di setiap perangkat tempat Anda membuka SimpleTime, namun tetap hanya sekali; jadwal yang terlewat otomatis dicatat susulan paling jauh 31 hari ke belakang. Jika hari pertama berada di masa lalu, hari-hari sejak itu ditambahkan saat Anda menyimpan, hingga setahun ke belakang. Anda tinggal mencatat tambahannya; fitur ini ada di Pengaturan › Pencatatan › Jadwal tetap, tanpa perlu Pro."
             ]
           },
           {

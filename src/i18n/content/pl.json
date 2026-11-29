@@ -441,7 +441,7 @@
             "id": "fixed-times",
             "q": "Czym są stałe terminy?",
             "a": [
-              "Powtarzające się terminy, takie jak lekcje, zmiany czy dyżury, dodajesz tylko raz: zadanie, dni tygodnia, początek i koniec, co tydzień albo co dwa tygodnie, od wybranego dnia i – jeśli chcesz – z datą końcową. Gdy termin minie, SimpleTime sam dodaje go jako wpis – na każdym urządzeniu, na którym otworzysz SimpleTime, a mimo to tylko raz; zaległe terminy uzupełnia najwyżej 31 dni wstecz. Ty zapisujesz już tylko to, co dochodzi; znajdziesz je w Ustawieniach › Zapis › Stałe terminy, bez Pro."
+              "Powtarzające się terminy, takie jak lekcje, zmiany czy dyżury, dodajesz tylko raz: zadanie, dni tygodnia, początek i koniec, co tydzień albo co dwa tygodnie, od wybranego dnia i – jeśli chcesz – z datą końcową. Gdy termin minie, SimpleTime sam dodaje go jako wpis – na każdym urządzeniu, na którym otworzysz SimpleTime, a mimo to tylko raz; sam uzupełnia zaległe terminy najwyżej 31 dni wstecz. Jeśli pierwszy dzień jest w przeszłości, przy zapisywaniu dochodzą też dni od tamtej pory, do roku wstecz. Ty zapisujesz już tylko to, co dochodzi; znajdziesz je w Ustawieniach › Zapis › Stałe terminy, bez Pro."
             ]
           },
           {

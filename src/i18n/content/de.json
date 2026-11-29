@@ -441,7 +441,7 @@
             "id": "fixed-times",
             "q": "Was sind feste Zeiten?",
             "a": [
-              "Wiederkehrende Zeiten wie Unterricht, Schichten oder Sprechstunden legst du einmal an: Aufgabe, Wochentage, Beginn und Ende, jede Woche oder jede zweite, ab einem Tag deiner Wahl und auf Wunsch mit Enddatum. Sobald eine Zeit vorbei ist, trägt SimpleTime sie selbst als Eintrag ein – auf jedem Gerät, auf dem du SimpleTime öffnest, und trotzdem nur einmal; nachgeholt wird höchstens 31 Tage zurück. Du erfasst nur noch, was dazukommt; zu finden unter Einstellungen › Erfassung › Feste Zeiten, ohne Pro."
+              "Wiederkehrende Zeiten wie Unterricht, Schichten oder Sprechstunden legst du einmal an: Aufgabe, Wochentage, Beginn und Ende, jede Woche oder jede zweite, ab einem Tag deiner Wahl und auf Wunsch mit Enddatum. Sobald eine Zeit vorbei ist, trägt SimpleTime sie selbst als Eintrag ein – auf jedem Gerät, auf dem du SimpleTime öffnest, und trotzdem nur einmal; von selbst holt SimpleTime höchstens 31 Tage nach. Liegt der erste Tag in der Vergangenheit, kommen die Tage seitdem beim Speichern dazu, bis zu einem Jahr zurück. Du erfasst nur noch, was dazukommt; zu finden unter Einstellungen › Erfassung › Feste Zeiten, ohne Pro."
             ]
           },
           {

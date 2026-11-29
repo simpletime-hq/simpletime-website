@@ -441,7 +441,7 @@
             "id": "fixed-times",
             "q": "Vad är fasta tider?",
             "a": [
-              "Återkommande tider som lektioner, arbetspass eller mottagningstider lägger du in en gång: uppgift, veckodagar, start och slut, varje vecka eller varannan vecka, från en dag du väljer och om du vill med ett slutdatum. Så snart en tid är över lägger SimpleTime själv in den som en post – på varje enhet där du öppnar SimpleTime, och ändå bara en gång; i efterhand läggs tider in högst 31 dagar bakåt. Du registrerar bara det som tillkommer; du hittar det under Inställningar › Registrering › Fasta tider, utan Pro."
+              "Återkommande tider som lektioner, arbetspass eller mottagningstider lägger du in en gång: uppgift, veckodagar, start och slut, varje vecka eller varannan vecka, från en dag du väljer och om du vill med ett slutdatum. Så snart en tid är över lägger SimpleTime själv in den som en post – på varje enhet där du öppnar SimpleTime, och ändå bara en gång; i efterhand läggs tider in automatiskt högst 31 dagar bakåt. Ligger den första dagen i det förflutna läggs dagarna sedan dess in när du sparar, upp till ett år bakåt. Du registrerar bara det som tillkommer; du hittar det under Inställningar › Registrering › Fasta tider, utan Pro."
             ]
           },
           {

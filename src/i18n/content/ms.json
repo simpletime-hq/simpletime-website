@@ -441,7 +441,7 @@
             "id": "fixed-times",
             "q": "Apakah itu waktu tetap?",
             "a": [
-              "Masa berulang seperti kelas, syif atau waktu konsultasi hanya perlu disediakan sekali: tugas, hari dalam seminggu, masa mula dan tamat, setiap minggu atau selang seminggu, bermula dari hari yang anda pilih dan dengan tarikh tamat jika mahu. Sebaik sahaja sesuatu waktu berlalu, SimpleTime merekodkannya sendiri – pada setiap peranti tempat anda membuka SimpleTime, namun tetap sekali sahaja; rekod susulan dibuat paling lama 31 hari ke belakang. Anda hanya perlu merekod masa tambahan; ciri ini terdapat di Seting › Perekodan › Waktu Tetap, tanpa perlu Pro."
+              "Masa berulang seperti kelas, syif atau waktu konsultasi hanya perlu disediakan sekali: tugas, hari dalam seminggu, masa mula dan tamat, setiap minggu atau selang seminggu, bermula dari hari yang anda pilih dan dengan tarikh tamat jika mahu. Sebaik sahaja sesuatu waktu berlalu, SimpleTime merekodkannya sendiri – pada setiap peranti tempat anda membuka SimpleTime, namun tetap sekali sahaja; rekod susulan dibuat secara automatik paling lama 31 hari ke belakang. Jika hari pertama berada pada masa lalu, hari-hari sejak itu ditambah apabila anda menyimpan, sehingga setahun ke belakang. Anda hanya perlu merekod masa tambahan; ciri ini terdapat di Seting › Perekodan › Waktu Tetap, tanpa perlu Pro."
             ]
           },
           {

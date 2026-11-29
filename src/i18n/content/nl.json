@@ -441,7 +441,7 @@
             "id": "fixed-times",
             "q": "Wat zijn vaste tijden?",
             "a": [
-              "Terugkerende tijden zoals lessen, diensten of spreekuren stel je één keer in: taak, weekdagen, begin en einde, elke week of elke twee weken, vanaf een dag naar keuze en desgewenst met een einddatum. Zodra een tijd voorbij is, voegt SimpleTime die zelf toe als registratie – op elk apparaat waarop je SimpleTime opent, en toch maar één keer; SimpleTime haalt daarbij hoogstens 31 dagen terug in. Je registreert alleen nog wat erbij komt; je vindt het onder Instellingen › Registratie › Vaste tijden, zonder Pro."
+              "Terugkerende tijden zoals lessen, diensten of spreekuren stel je één keer in: taak, weekdagen, begin en einde, elke week of elke twee weken, vanaf een dag naar keuze en desgewenst met een einddatum. Zodra een tijd voorbij is, voegt SimpleTime die zelf toe als registratie – op elk apparaat waarop je SimpleTime opent, en toch maar één keer; SimpleTime haalt vanzelf hoogstens 31 dagen terug in. Ligt de eerste dag in het verleden, dan worden de dagen sindsdien bij het bewaren toegevoegd, tot een jaar terug. Je registreert alleen nog wat erbij komt; je vindt het onder Instellingen › Registratie › Vaste tijden, zonder Pro."
             ]
           },
           {

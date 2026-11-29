@@ -441,7 +441,7 @@
             "id": "fixed-times",
             "q": "Mitä kiinteät ajat ovat?",
             "a": [
-              "Toistuvat ajat, kuten oppitunnit, työvuorot tai vastaanottoajat, lisäät vain kerran: tehtävä, viikonpäivät, alku ja loppu, joka viikko tai joka toinen viikko, valitsemastasi päivästä alkaen ja halutessasi päättymispäivän kanssa. Heti kun aika on päättynyt, SimpleTime kirjaa sen itsestään – jokaisella laitteella, jolla avaat SimpleTimen, ja silti vain kerran; jälkikäteen se kirjaa enintään 31 päivää taaksepäin. Itse kirjaat enää vain sen, mitä tulee lisää; löydät toiminnon kohdasta Asetukset › Kirjaus › Kiinteät ajat, eikä se vaadi Prota."
+              "Toistuvat ajat, kuten oppitunnit, työvuorot tai vastaanottoajat, lisäät vain kerran: tehtävä, viikonpäivät, alku ja loppu, joka viikko tai joka toinen viikko, valitsemastasi päivästä alkaen ja halutessasi päättymispäivän kanssa. Heti kun aika on päättynyt, SimpleTime kirjaa sen itsestään – jokaisella laitteella, jolla avaat SimpleTimen, ja silti vain kerran; jälkikäteen se kirjaa itsestään enintään 31 päivää taaksepäin. Jos ensimmäinen päivä on menneisyydessä, siitä lähtien kuluneet päivät lisätään tallennettaessa, enintään vuoden ajalta. Itse kirjaat enää vain sen, mitä tulee lisää; löydät toiminnon kohdasta Asetukset › Kirjaus › Kiinteät ajat, eikä se vaadi Prota."
             ]
           },
           {

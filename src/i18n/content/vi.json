@@ -441,7 +441,7 @@
             "id": "fixed-times",
             "q": "Giờ cố định là gì?",
             "a": [
-              "Những khung giờ lặp lại như giờ học, ca làm hay giờ tư vấn chỉ cần tạo một lần: công việc, các ngày trong tuần, giờ bắt đầu và kết thúc, mỗi tuần hoặc mỗi 2 tuần, từ một ngày bạn chọn và có ngày kết thúc nếu bạn muốn. Ngay khi một khung giờ kết thúc, SimpleTime tự ghi nó thành một mục – trên mọi thiết bị mà bạn mở SimpleTime, nhưng vẫn chỉ một lần; việc ghi bù chỉ lùi lại tối đa 31 ngày. Bạn chỉ cần ghi phần phát sinh thêm; tính năng này nằm trong Cài đặt › Ghi giờ › Giờ cố định, không cần Pro."
+              "Những khung giờ lặp lại như giờ học, ca làm hay giờ tư vấn chỉ cần tạo một lần: công việc, các ngày trong tuần, giờ bắt đầu và kết thúc, mỗi tuần hoặc mỗi 2 tuần, từ một ngày bạn chọn và có ngày kết thúc nếu bạn muốn. Ngay khi một khung giờ kết thúc, SimpleTime tự ghi nó thành một mục – trên mọi thiết bị mà bạn mở SimpleTime, nhưng vẫn chỉ một lần; việc tự ghi bù chỉ lùi lại tối đa 31 ngày. Nếu ngày đầu tiên nằm trong quá khứ, các ngày kể từ đó sẽ được thêm khi bạn lưu, lùi lại tới một năm. Bạn chỉ cần ghi phần phát sinh thêm; tính năng này nằm trong Cài đặt › Ghi giờ › Giờ cố định, không cần Pro."
             ]
           },
           {

@@ -441,7 +441,7 @@
             "id": "fixed-times",
             "q": "Ano ang mga nakatakdang oras?",
             "a": [
-              "Isang beses mo lang itatakda ang mga umuulit na oras gaya ng klase, shift o oras ng konsultasyon: gawain, mga araw ng linggo, simula at katapusan, bawat linggo o bawat 2 linggo, mula sa araw na pipiliin mo at may petsa ng katapusan kung gusto mo. Sa sandaling matapos ang isang oras, kusa itong itatala ng SimpleTime bilang entry – sa bawat device kung saan mo binubuksan ang SimpleTime, pero iisang beses lang ito itatala; hinahabol nito ang hanggang 31 araw pabalik. Ang itatala mo na lang ay ang dagdag; makikita mo ito sa Mga setting › Pagtatala › Mga nakatakdang oras, hindi kailangan ng Pro."
+              "Isang beses mo lang itatakda ang mga umuulit na oras gaya ng klase, shift o oras ng konsultasyon: gawain, mga araw ng linggo, simula at katapusan, bawat linggo o bawat 2 linggo, mula sa araw na pipiliin mo at may petsa ng katapusan kung gusto mo. Sa sandaling matapos ang isang oras, kusa itong itatala ng SimpleTime bilang entry – sa bawat device kung saan mo binubuksan ang SimpleTime, pero iisang beses lang ito itatala; kusa nitong hinahabol ang hanggang 31 araw pabalik. Kung nasa nakaraan ang unang araw, idinadagdag ang mga araw mula noon kapag nag-save ka, hanggang isang taon pabalik. Ang itatala mo na lang ay ang dagdag; makikita mo ito sa Mga setting › Pagtatala › Mga nakatakdang oras, hindi kailangan ng Pro."
             ]
           },
           {

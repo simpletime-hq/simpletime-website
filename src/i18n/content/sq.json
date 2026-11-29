@@ -441,7 +441,7 @@
             "id": "fixed-times",
             "q": "Çfarë janë oraret fikse?",
             "a": [
-              "Oraret që përsëriten, si orët e mësimit, turnet ose orari i pritjes, i krijoni një herë: detyrën, ditët e javës, fillimin dhe mbarimin, çdo javë ose çdo dy javë, nga një ditë që zgjidhni ju dhe, nëse doni, me një datë mbarimi. Sapo të mbarojë një orar, SimpleTime e regjistron vetë – në çdo pajisje ku hapni SimpleTime, e megjithatë vetëm një herë; plotëson më së shumti 31 ditët e fundit. Ju regjistroni vetëm atë që shtohet përveç tyre; e gjeni te Cilësimet › Regjistrimi › Oraret fikse, pa pasur nevojë për Pro."
+              "Oraret që përsëriten, si orët e mësimit, turnet ose orari i pritjes, i krijoni një herë: detyrën, ditët e javës, fillimin dhe mbarimin, çdo javë ose çdo dy javë, nga një ditë që zgjidhni ju dhe, nëse doni, me një datë mbarimi. Sapo të mbarojë një orar, SimpleTime e regjistron vetë – në çdo pajisje ku hapni SimpleTime, e megjithatë vetëm një herë; vetvetiu plotëson më së shumti 31 ditët e fundit. Nëse dita e parë është në të kaluarën, ditët që nga ajo ditë shtohen kur ruani, deri në një vit prapa. Ju regjistroni vetëm atë që shtohet përveç tyre; e gjeni te Cilësimet › Regjistrimi › Oraret fikse, pa pasur nevojë për Pro."
             ]
           },
           {

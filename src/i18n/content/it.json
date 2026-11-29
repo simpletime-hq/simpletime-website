@@ -441,7 +441,7 @@
             "id": "fixed-times",
             "q": "Cosa sono gli orari fissi?",
             "a": [
-              "Gli orari ricorrenti, come lezioni, turni o orari di ricevimento, li crei una sola volta: attività, giorni della settimana, inizio e fine, ogni settimana o ogni due settimane, a partire da un giorno a tua scelta e, se vuoi, con una data di fine. Appena un orario è passato, SimpleTime lo registra da solo come voce – su ogni dispositivo su cui apri SimpleTime, eppure una sola volta; recupera al massimo gli ultimi 31 giorni. Registri solo ciò che si aggiunge; trovi la funzione in Impostazioni › Registrazione › Orari fissi, senza Pro."
+              "Gli orari ricorrenti, come lezioni, turni o orari di ricevimento, li crei una sola volta: attività, giorni della settimana, inizio e fine, ogni settimana o ogni due settimane, a partire da un giorno a tua scelta e, se vuoi, con una data di fine. Appena un orario è passato, SimpleTime lo registra da solo come voce – su ogni dispositivo su cui apri SimpleTime, eppure una sola volta; da solo recupera al massimo gli ultimi 31 giorni. Se il primo giorno è nel passato, i giorni trascorsi da allora vengono aggiunti al salvataggio, fino a un anno indietro. Registri solo ciò che si aggiunge; trovi la funzione in Impostazioni › Registrazione › Orari fissi, senza Pro."
             ]
           },
           {

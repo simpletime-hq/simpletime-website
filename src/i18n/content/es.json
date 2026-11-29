@@ -441,7 +441,7 @@
             "id": "fixed-times",
             "q": "¿Qué son los horarios fijos?",
             "a": [
-              "Los horarios que se repiten, como clases, turnos u horas de atención, los creas una sola vez: tarea, días de la semana, inicio y fin, cada semana o cada dos semanas, a partir del día que elijas y, si quieres, con fecha de fin. En cuanto termina un horario, SimpleTime lo registra por sí solo como entrada – en cada dispositivo en el que abras SimpleTime, y aun así solo una vez; recupera como máximo los últimos 31 días. Solo tienes que registrar lo que se añada; lo encontrarás en Ajustes › Registro › Horarios fijos, sin necesidad de Pro."
+              "Los horarios que se repiten, como clases, turnos u horas de atención, los creas una sola vez: tarea, días de la semana, inicio y fin, cada semana o cada dos semanas, a partir del día que elijas y, si quieres, con fecha de fin. En cuanto termina un horario, SimpleTime lo registra por sí solo como entrada – en cada dispositivo en el que abras SimpleTime, y aun así solo una vez; por sí solo recupera como máximo los últimos 31 días. Si el primer día está en el pasado, los días desde entonces se añaden al guardar, hasta un año atrás. Solo tienes que registrar lo que se añada; lo encontrarás en Ajustes › Registro › Horarios fijos, sin necesidad de Pro."
             ]
           },
           {

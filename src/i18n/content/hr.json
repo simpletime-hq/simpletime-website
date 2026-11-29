@@ -441,7 +441,7 @@
             "id": "fixed-times",
             "q": "Što su stalni termini?",
             "a": [
-              "Termine koji se ponavljaju, poput nastave, smjena ili uredovnog vremena, postaviš samo jednom: zadatak, dane u tjednu, početak i kraj, svaki tjedan ili svaki drugi tjedan, od dana koji odabereš i po želji s datumom završetka. Čim termin prođe, SimpleTime ga sam unosi – na svakom uređaju na kojem otvoriš SimpleTime, a ipak samo jednom; unatrag nadoknađuje najviše 31 dan. Ti mjeriš samo ono što dođe povrh toga; funkciju nalaziš pod Postavke › Mjerenje › Stalni termini, bez Proa."
+              "Termine koji se ponavljaju, poput nastave, smjena ili uredovnog vremena, postaviš samo jednom: zadatak, dane u tjednu, početak i kraj, svaki tjedan ili svaki drugi tjedan, od dana koji odabereš i po želji s datumom završetka. Čim termin prođe, SimpleTime ga sam unosi – na svakom uređaju na kojem otvoriš SimpleTime, a ipak samo jednom; sam unatrag nadoknađuje najviše 31 dan. Ako je prvi dan u prošlosti, pri spremanju se dodaju i dani od tada, do jedne godine unatrag. Ti mjeriš samo ono što dođe povrh toga; funkciju nalaziš pod Postavke › Mjerenje › Stalni termini, bez Proa."
             ]
           },
           {

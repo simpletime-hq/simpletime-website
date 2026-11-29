@@ -441,7 +441,7 @@
             "id": "fixed-times",
             "q": "Hvad er faste tider?",
             "a": [
-              "Tilbagevendende tider som undervisning, vagter eller træffetider opretter du én gang: opgave, ugedage, start og slut, hver uge eller hver anden uge, fra en dag, du vælger, og med en slutdato, hvis du vil. Så snart en tid er forbi, tilføjer SimpleTime den selv som post – på alle enheder, hvor du åbner SimpleTime, og alligevel kun én gang; manglende tider indhentes højst 31 dage bagud. Du registrerer kun det, der kommer oveni; funktionen finder du under Indstillinger › Registrering › Faste tider, uden Pro."
+              "Tilbagevendende tider som undervisning, vagter eller træffetider opretter du én gang: opgave, ugedage, start og slut, hver uge eller hver anden uge, fra en dag, du vælger, og med en slutdato, hvis du vil. Så snart en tid er forbi, tilføjer SimpleTime den selv som post – på alle enheder, hvor du åbner SimpleTime, og alligevel kun én gang; af sig selv indhenter SimpleTime manglende tider højst 31 dage bagud. Ligger den første dag i fortiden, kommer dagene siden da med, når du gemmer – op til et år bagud. Du registrerer kun det, der kommer oveni; funktionen finder du under Indstillinger › Registrering › Faste tider, uden Pro."
             ]
           },
           {

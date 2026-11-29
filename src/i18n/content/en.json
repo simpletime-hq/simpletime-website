@@ -441,7 +441,7 @@
             "id": "fixed-times",
             "q": "What are fixed times?",
             "a": [
-              "Recurring times like classes, shifts or office hours are set up once: task, weekdays, start and end, every week or every other week, from a day you choose and with an end date if you like. As soon as a time is over, SimpleTime enters it by itself – on every device where you open SimpleTime, and still only once; it catches up at most 31 days back. You only track what comes on top; you’ll find it under Settings › Tracking › Fixed Times, no Pro needed."
+              "Recurring times like classes, shifts or office hours are set up once: task, weekdays, start and end, every week or every other week, from a day you choose and with an end date if you like. As soon as a time is over, SimpleTime enters it by itself – on every device where you open SimpleTime, and still only once; on its own, it catches up at most 31 days back. If the first day is in the past, the days since then are added when you save, going back up to a year. You only track what comes on top; you’ll find it under Settings › Tracking › Fixed Times, no Pro needed."
             ]
           },
           {

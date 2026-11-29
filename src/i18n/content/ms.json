@@ -476,7 +476,7 @@
             "id": "notes",
             "q": "Bolehkah saya menambah nota pada entri?",
             "a": [
-              "Ya, setiap entri boleh mempunyai nota – apa yang anda kerjakan atau dengan siapa anda bekerja. Anda menambahnya semasa mencipta atau mengedit entri dalam tab Hari, atau, semasa jam berjalan, dengan mengetik entri yang sedang berjalan di bahagian atas tab Rekod. Anda melihat nota itu apabila membuka entri, dalam info tugas di bawah “Semua entri”, dalam bahagian PDF “Semua entri” dan dalam eksport CSV; sandaran turut menyimpannya."
+              "Ya, setiap entri boleh mempunyai nota – apa yang anda kerjakan atau dengan siapa anda bekerja. Anda menambahnya semasa mencipta atau mengedit entri dalam tab Hari, atau, semasa jam berjalan, dengan mengetik entri yang sedang berjalan di bahagian atas tab Rekod. Anda melihat nota itu dalam tab Hari betul-betul di bawah entri, apabila membuka entri, dalam info tugas di bawah “Semua entri”, dalam bahagian PDF “Semua entri” dan dalam eksport CSV; sandaran turut menyimpannya."
             ]
           },
           {

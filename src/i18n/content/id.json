@@ -476,7 +476,7 @@
             "id": "notes",
             "q": "Bisakah saya menambahkan catatan pada entri?",
             "a": [
-              "Bisa, setiap entri dapat diberi catatan – apa yang Anda kerjakan, atau dengan siapa Anda bekerja. Anda menambahkannya saat membuat atau mengubah entri di tab Hari, atau, selama jam berjalan, dengan mengetuk entri yang sedang berjalan di bagian atas tab Pencatatan. Catatannya terlihat saat Anda membuka entri itu, di info tugas pada “Semua catatan”, di bagian PDF “Semua catatan”, dan di ekspor CSV; cadangan juga ikut menyimpannya."
+              "Bisa, setiap entri dapat diberi catatan – apa yang Anda kerjakan, atau dengan siapa Anda bekerja. Anda menambahkannya saat membuat atau mengubah entri di tab Hari, atau, selama jam berjalan, dengan mengetuk entri yang sedang berjalan di bagian atas tab Pencatatan. Catatannya terlihat di tab Hari tepat di bawah entri, saat Anda membuka entri itu, di info tugas pada “Semua catatan”, di bagian PDF “Semua catatan”, dan di ekspor CSV; cadangan juga ikut menyimpannya."
             ]
           },
           {

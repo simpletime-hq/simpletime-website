@@ -476,7 +476,7 @@
             "id": "notes",
             "q": "Kan jag lägga till anteckningar på poster?",
             "a": [
-              "Ja, varje post kan ha en anteckning – vad du arbetade med eller vem du samarbetade med. Du skriver den när du lägger till eller redigerar en post på fliken Dag, och medan en registrering pågår genom att trycka på den högst upp på fliken Registrering. Anteckningen syns när du öppnar posten, i en uppgifts info under ”Alla poster”, i avsnittet ”Alla poster” i PDF-rapporten och i CSV-exporten; säkerhetskopiorna tar med den."
+              "Ja, varje post kan ha en anteckning – vad du arbetade med eller vem du samarbetade med. Du skriver den när du lägger till eller redigerar en post på fliken Dag, och medan en registrering pågår genom att trycka på den högst upp på fliken Registrering. Anteckningen syns på fliken Dag direkt under posten, när du öppnar posten, i en uppgifts info under ”Alla poster”, i avsnittet ”Alla poster” i PDF-rapporten och i CSV-exporten; säkerhetskopiorna tar med den."
             ]
           },
           {

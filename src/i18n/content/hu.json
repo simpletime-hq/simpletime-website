@@ -476,7 +476,7 @@
             "id": "notes",
             "q": "Írhatok jegyzetet a bejegyzésekhez?",
             "a": [
-              "Igen, minden bejegyzéshez tartozhat jegyzet – hogy min dolgoztál, vagy kivel. A Nap fülön egy bejegyzés létrehozásakor vagy szerkesztésekor írhatod hozzá, amíg pedig fut az óra, a Mérés fül tetején a futó bejegyzésre koppintva. A jegyzetet látod, ha megnyitod a bejegyzést, egy feladat infójában a „Minden bejegyzés” alatt, a PDF „Összes bejegyzés” szakaszában és a CSV-exportban; a mentések is tartalmazzák."
+              "Igen, minden bejegyzéshez tartozhat jegyzet – hogy min dolgoztál, vagy kivel. A Nap fülön egy bejegyzés létrehozásakor vagy szerkesztésekor írhatod hozzá, amíg pedig fut az óra, a Mérés fül tetején a futó bejegyzésre koppintva. A jegyzetet látod a Nap fülön közvetlenül a bejegyzés alatt, a bejegyzés megnyitásakor, egy feladat infójában a „Minden bejegyzés” alatt, a PDF „Összes bejegyzés” szakaszában és a CSV-exportban; a mentések is tartalmazzák."
             ]
           },
           {

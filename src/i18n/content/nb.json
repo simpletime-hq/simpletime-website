@@ -476,7 +476,7 @@
             "id": "notes",
             "q": "Kan jeg legge til notater på oppføringer?",
             "a": [
-              "Ja, hver oppføring kan ha et notat – hva du jobbet med, eller hvem du jobbet sammen med. Du skriver det når du lager eller redigerer en oppføring i fanen Dag, og mens klokken går, ved å trykke på den pågående oppføringen øverst i fanen Registrering. Notatet ser du når du åpner oppføringen, i infoen til en oppgave under «Alle oppføringer», i delen «Alle oppføringer» i PDF-rapporten og i CSV-eksporten; sikkerhetskopiene tar det med."
+              "Ja, hver oppføring kan ha et notat – hva du jobbet med, eller hvem du jobbet sammen med. Du skriver det når du lager eller redigerer en oppføring i fanen Dag, og mens klokken går, ved å trykke på den pågående oppføringen øverst i fanen Registrering. Notatet ser du i fanen Dag rett under oppføringen, når du åpner oppføringen, i infoen til en oppgave under «Alle oppføringer», i delen «Alle oppføringer» i PDF-rapporten og i CSV-eksporten; sikkerhetskopiene tar det med."
             ]
           },
           {

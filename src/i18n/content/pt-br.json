@@ -476,7 +476,7 @@
             "id": "notes",
             "q": "Posso adicionar notas aos registros?",
             "a": [
-              "Sim, cada registro pode ter uma nota – no que você trabalhou ou com quem. Você a escreve ao criar ou editar um registro na aba Dia ou, enquanto o cronômetro está contando, tocando no registro em andamento no topo da aba Registro. A nota aparece quando você abre o registro, na info de uma tarefa em “Todos os registros”, na seção “Todos os registros” do PDF e na exportação em CSV; os backups também a incluem."
+              "Sim, cada registro pode ter uma nota – no que você trabalhou ou com quem. Você a escreve ao criar ou editar um registro na aba Dia ou, enquanto o cronômetro está contando, tocando no registro em andamento no topo da aba Registro. A nota aparece na aba Dia logo abaixo do registro, ao abrir o registro, na info de uma tarefa em “Todos os registros”, na seção “Todos os registros” do PDF e na exportação em CSV; os backups também a incluem."
             ]
           },
           {

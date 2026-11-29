@@ -476,7 +476,7 @@
             "id": "notes",
             "q": "Mogu li unosima dodati bilješke?",
             "a": [
-              "Da, svaki unos može imati bilješku – na čemu se radilo ili s kim. Dodaješ je kad stvaraš ili uređuješ unos na kartici Dan, a dok sat ide, dodirom na unos u tijeku na vrhu kartice Mjerenje. Bilješku vidiš kad otvoriš unos, u podacima zadatka pod „Svi unosi”, u odjeljku „Svi unosi” PDF izvještaja i u CSV izvozu; sigurnosne kopije je također spremaju."
+              "Da, svaki unos može imati bilješku – na čemu se radilo ili s kim. Dodaješ je kad stvaraš ili uređuješ unos na kartici Dan, a dok sat ide, dodirom na unos u tijeku na vrhu kartice Mjerenje. Bilješku vidiš na kartici Dan odmah ispod unosa, pri otvaranju unosa, u podacima zadatka pod „Svi unosi”, u odjeljku „Svi unosi” PDF izvještaja i u CSV izvozu; sigurnosne kopije je također spremaju."
             ]
           },
           {

@@ -476,7 +476,7 @@
             "id": "notes",
             "q": "Můžu k záznamům přidat poznámky?",
             "a": [
-              "Ano, každý záznam může mít poznámku – na čem jsi pracoval nebo s kým. Přidáš ji při vytváření nebo úpravě záznamu na kartě Den; když hodiny běží, také klepnutím na běžící záznam nahoře na kartě Zápis. Poznámku uvidíš, když záznam otevřeš, v informacích o úkolu v části „Všechny záznamy“, v části „Všechny záznamy“ v PDF a v exportu CSV; zálohy ji obsahují také."
+              "Ano, každý záznam může mít poznámku – na čem jsi pracoval nebo s kým. Přidáš ji při vytváření nebo úpravě záznamu na kartě Den; když hodiny běží, také klepnutím na běžící záznam nahoře na kartě Zápis. Poznámku uvidíš na kartě Den hned pod záznamem, při otevření záznamu, v informacích o úkolu v části „Všechny záznamy“, v části „Všechny záznamy“ v PDF a v exportu CSV; zálohy ji obsahují také."
             ]
           },
           {

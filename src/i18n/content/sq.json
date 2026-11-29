@@ -476,7 +476,7 @@
             "id": "notes",
             "q": "A mund t’u shtoj shënime regjistrimeve?",
             "a": [
-              "Po, çdo regjistrim mund të ketë një shënim – për çfarë keni punuar ose me kë. E shtoni kur krijoni ose modifikoni një regjistrim te skeda Dita, ose, ndërsa kronometri është në vazhdim, duke prekur regjistrimin në vazhdim në krye të skedës Regjistrimi. Shënimin e shihni kur hapni regjistrimin, te info e një detyre nën “Të gjitha regjistrimet”, në seksionin “Të gjitha regjistrimet” të raportit PDF dhe në eksportimin CSV; kopjet rezervë e përfshijnë."
+              "Po, çdo regjistrim mund të ketë një shënim – për çfarë keni punuar ose me kë. E shtoni kur krijoni ose modifikoni një regjistrim te skeda Dita, ose, ndërsa kronometri është në vazhdim, duke prekur regjistrimin në vazhdim në krye të skedës Regjistrimi. Shënimin e shihni te skeda Dita menjëherë poshtë regjistrimit, me hapjen e regjistrimit, te info e një detyre nën “Të gjitha regjistrimet”, në seksionin “Të gjitha regjistrimet” të raportit PDF dhe në eksportimin CSV; kopjet rezervë e përfshijnë."
             ]
           },
           {

@@ -476,7 +476,7 @@
             "id": "notes",
             "q": "Kann ich Einträgen Notizen geben?",
             "a": [
-              "Ja, jeder Eintrag kann eine Notiz tragen – woran du gearbeitet hast oder mit wem. Du schreibst sie beim Anlegen oder Bearbeiten eines Eintrags im Tag-Tab dazu, und solange eine Erfassung läuft, mit einem Tipp auf sie oben im Tracking-Tab. Zu sehen ist die Notiz, wenn du den Eintrag öffnest, in der Info einer Aufgabe unter „Alle Einträge“, im PDF-Abschnitt „Alle Einträge“ und im CSV-Export; Backups nehmen sie mit."
+              "Ja, jeder Eintrag kann eine Notiz tragen – woran du gearbeitet hast oder mit wem. Du schreibst sie beim Anlegen oder Bearbeiten eines Eintrags im Tag-Tab dazu, und solange eine Erfassung läuft, mit einem Tipp auf sie oben im Tracking-Tab. Zu sehen ist die Notiz im Tag-Tab gleich unter dem Eintrag, beim Öffnen des Eintrags, in der Info einer Aufgabe unter „Alle Einträge“, im PDF-Abschnitt „Alle Einträge“ und im CSV-Export; Backups nehmen sie mit."
             ]
           },
           {

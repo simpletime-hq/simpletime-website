@@ -476,7 +476,7 @@
             "id": "notes",
             "q": "Czy mogę dodawać notatki do wpisów?",
             "a": [
-              "Tak, każdy wpis może mieć notatkę – nad czym pracowałeś albo z kim. Dodajesz ją, gdy tworzysz lub edytujesz wpis na karcie „Dzień”, a gdy zegar idzie – dotykając trwającego wpisu na górze karty „Zapis”. Notatkę widać po otwarciu wpisu, w informacjach o zadaniu w części „Wszystkie wpisy”, w sekcji „Wszystkie wpisy” raportu PDF i w eksporcie CSV; kopie zapasowe też ją zawierają."
+              "Tak, każdy wpis może mieć notatkę – nad czym pracowałeś albo z kim. Dodajesz ją, gdy tworzysz lub edytujesz wpis na karcie „Dzień”, a gdy zegar idzie – dotykając trwającego wpisu na górze karty „Zapis”. Notatkę widać na karcie „Dzień” tuż pod wpisem, po otwarciu wpisu, w informacjach o zadaniu w części „Wszystkie wpisy”, w sekcji „Wszystkie wpisy” raportu PDF i w eksporcie CSV; kopie zapasowe też ją zawierają."
             ]
           },
           {

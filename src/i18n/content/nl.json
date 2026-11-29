@@ -476,7 +476,7 @@
             "id": "notes",
             "q": "Kan ik notities bij registraties zetten?",
             "a": [
-              "Ja, elke registratie kan een notitie hebben – waaraan je hebt gewerkt, of met wie. Je schrijft die erbij als je in het tabblad Dag een registratie aanmaakt of wijzigt, en zolang een registratie loopt, met een tik erop bovenaan in het tabblad Registratie. Je ziet de notitie als je de registratie opent, in de info van een taak onder „Alle registraties”, in het onderdeel „Alle registraties” van het pdf-rapport en in de CSV-export; back-ups nemen die mee."
+              "Ja, elke registratie kan een notitie hebben – waaraan je hebt gewerkt, of met wie. Je schrijft die erbij als je in het tabblad Dag een registratie aanmaakt of wijzigt, en zolang een registratie loopt, met een tik erop bovenaan in het tabblad Registratie. Je ziet de notitie in het tabblad Dag direct onder de registratie, als je de registratie opent, in de info van een taak onder „Alle registraties”, in het onderdeel „Alle registraties” van het pdf-rapport en in de CSV-export; back-ups nemen die mee."
             ]
           },
           {

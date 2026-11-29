@@ -476,7 +476,7 @@
             "id": "notes",
             "q": "Kan jeg tilføje noter til poster?",
             "a": [
-              "Ja, hver post kan have en note – hvad du arbejdede med, eller hvem du arbejdede sammen med. Du skriver den, når du opretter eller redigerer en post på fanen Dag, eller, mens uret kører, ved at trykke på posten, der kører, øverst på fanen Registrering. Noten ses, når du åbner posten, i en opgaves info under “Alle poster”, i PDF-afsnittet “Alle poster” og i CSV-eksporten; backupper tager den med."
+              "Ja, hver post kan have en note – hvad du arbejdede med, eller hvem du arbejdede sammen med. Du skriver den, når du opretter eller redigerer en post på fanen Dag, eller, mens uret kører, ved at trykke på posten, der kører, øverst på fanen Registrering. Noten ses på fanen Dag lige under posten, når du åbner posten, i en opgaves info under “Alle poster”, i PDF-afsnittet “Alle poster” og i CSV-eksporten; backupper tager den med."
             ]
           },
           {

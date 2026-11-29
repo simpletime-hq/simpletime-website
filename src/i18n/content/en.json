@@ -476,7 +476,7 @@
             "id": "notes",
             "q": "Can I add notes to entries?",
             "a": [
-              "Yes, every entry can carry a note – what you worked on, or who you worked with. You add it when you create or edit an entry in the Day tab, or, while the clock is running, by tapping the running entry at the top of the Tracking tab. You see the note when you open the entry, in a task’s info under “All entries”, in the PDF section “All entries” and in the CSV export; backups include it."
+              "Yes, every entry can carry a note – what you worked on, or who you worked with. You add it when you create or edit an entry in the Day tab, or, while the clock is running, by tapping the running entry at the top of the Tracking tab. You see the note in the Day tab right below the entry, when you open the entry, in a task’s info under “All entries”, in the PDF section “All entries” and in the CSV export; backups include it."
             ]
           },
           {

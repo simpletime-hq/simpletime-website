@@ -476,7 +476,7 @@
             "id": "notes",
             "q": "Pot adăuga note la înregistrări?",
             "a": [
-              "Da, fiecare înregistrare poate avea o notă – la ce ai lucrat sau cu cine. O adaugi când creezi sau editezi o înregistrare în fila Zi ori, cât timp ceasul merge, atingând înregistrarea în curs, sus în fila Înregistrare. Nota o vezi când deschizi înregistrarea, în informațiile unei activități la „Toate înregistrările”, în secțiunea PDF „Toate înregistrările” și în exportul CSV; copiile de siguranță o includ."
+              "Da, fiecare înregistrare poate avea o notă – la ce ai lucrat sau cu cine. O adaugi când creezi sau editezi o înregistrare în fila Zi ori, cât timp ceasul merge, atingând înregistrarea în curs, sus în fila Înregistrare. Nota o vezi în fila Zi chiar sub înregistrare, la deschiderea înregistrării, în informațiile unei activități la „Toate înregistrările”, în secțiunea PDF „Toate înregistrările” și în exportul CSV; copiile de siguranță o includ."
             ]
           },
           {

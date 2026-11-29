@@ -476,7 +476,7 @@
             "id": "notes",
             "q": "Voinko lisätä merkintöihin muistiinpanoja?",
             "a": [
-              "Kyllä, jokaisella merkinnällä voi olla muistiinpano – mitä teit tai kenen kanssa. Lisäät sen, kun luot tai muokkaat merkintää Päivä-välilehdellä, tai kellon käydessä napauttamalla käynnissä olevaa merkintää Kirjaus-välilehden ylälaidassa. Muistiinpanon näet, kun avaat merkinnän, tehtävän tiedoissa kohdassa ”Kaikki merkinnät”, PDF-raportin osiossa ”Kaikki merkinnät” ja CSV-viennissä; varmuuskopiot sisältävät sen."
+              "Kyllä, jokaisella merkinnällä voi olla muistiinpano – mitä teit tai kenen kanssa. Lisäät sen, kun luot tai muokkaat merkintää Päivä-välilehdellä, tai kellon käydessä napauttamalla käynnissä olevaa merkintää Kirjaus-välilehden ylälaidassa. Muistiinpanon näet Päivä-välilehdellä heti merkinnän alla, kun avaat merkinnän, tehtävän tiedoissa kohdassa ”Kaikki merkinnät”, PDF-raportin osiossa ”Kaikki merkinnät” ja CSV-viennissä; varmuuskopiot sisältävät sen."
             ]
           },
           {

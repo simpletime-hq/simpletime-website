@@ -476,7 +476,7 @@
             "id": "notes",
             "q": "Tôi có thể thêm ghi chú cho các mục không?",
             "a": [
-              "Được, mỗi mục đều có thể kèm một ghi chú – bạn đã làm gì, hoặc làm cùng ai. Bạn thêm ghi chú khi tạo hoặc sửa một mục trong tab Ngày, hoặc trong lúc đồng hồ đang chạy, bằng cách chạm vào mục đang chạy ở trên cùng của tab Ghi giờ. Bạn thấy ghi chú khi mở mục đó, trong thông tin của công việc ở “Mọi mục”, trong phần “Tất cả các mục” của PDF và trong tệp CSV xuất ra; bản sao lưu cũng lưu cả ghi chú."
+              "Được, mỗi mục đều có thể kèm một ghi chú – bạn đã làm gì, hoặc làm cùng ai. Bạn thêm ghi chú khi tạo hoặc sửa một mục trong tab Ngày, hoặc trong lúc đồng hồ đang chạy, bằng cách chạm vào mục đang chạy ở trên cùng của tab Ghi giờ. Bạn thấy ghi chú trong tab Ngày ngay bên dưới mục, khi mở mục đó, trong thông tin của công việc ở “Mọi mục”, trong phần “Tất cả các mục” của PDF và trong tệp CSV xuất ra; bản sao lưu cũng lưu cả ghi chú."
             ]
           },
           {

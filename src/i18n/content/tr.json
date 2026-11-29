@@ -476,7 +476,7 @@
             "id": "notes",
             "q": "Kayıtlara not ekleyebilir miyim?",
             "a": [
-              "Evet, her kayıt bir not taşıyabilir – ne üzerinde çalıştığın ya da kiminle çalıştığın. Notu, Gün sekmesinde bir kaydı oluştururken ya da düzenlerken eklersin; bir kayıt sürerken ise Kayıt sekmesinin en üstünde ona dokunarak. Notu kaydı açtığında, bir görevin bilgilerinde “Tüm kayıtlar” altında, PDF raporun “Tüm kayıtlar” bölümünde ve CSV dışa aktarımında görürsün; yedekler de onu içerir."
+              "Evet, her kayıt bir not taşıyabilir – ne üzerinde çalıştığın ya da kiminle çalıştığın. Notu, Gün sekmesinde bir kaydı oluştururken ya da düzenlerken eklersin; bir kayıt sürerken ise Kayıt sekmesinin en üstünde ona dokunarak. Notu Gün sekmesinde kaydın hemen altında, kaydı açtığında, bir görevin bilgilerinde “Tüm kayıtlar” altında, PDF raporun “Tüm kayıtlar” bölümünde ve CSV dışa aktarımında görürsün; yedekler de onu içerir."
             ]
           },
           {

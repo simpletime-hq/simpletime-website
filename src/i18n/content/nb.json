@@ -58,7 +58,7 @@
         "title": "På alle enheter",
         "points": [
           "iPhone, iPad og Mac, holdt i synk via iCloud eller LaCodea ID",
-          "41 språk, uavhengig av språket på enheten din",
+          "51 språk, uavhengig av språket på enheten din",
           "VoiceOver og dynamisk tekst overalt"
         ]
       },
@@ -305,7 +305,7 @@
     "terms": "Bruksvilkår (EULA)",
     "privacy": "Personvernerklæring",
     "freeTitle": "Dette forblir gratis",
-    "freeBody": "Alt du trenger for å registrere: oppgaver og underoppgaver, faste tider, dagsvisningen og tidslinjen, diagrammer og statistikk, PDF-rapporten og CSV-eksporten, widgeter, Live-aktiviteten, Kontrollsenter og Siri, synkronisering via iCloud eller LaCodea ID, sikkerhetskopiplaner og applåsen – på 41 språk. Ingen konto, ingen reklame, ikke noe salg av dataene dine.",
+    "freeBody": "Alt du trenger for å registrere: oppgaver og underoppgaver, faste tider, dagsvisningen og tidslinjen, diagrammer og statistikk, PDF-rapporten og CSV-eksporten, widgeter, Live-aktiviteten, Kontrollsenter og Siri, synkronisering via iCloud eller LaCodea ID, sikkerhetskopiplaner og applåsen – på 51 språk. Ingen konto, ingen reklame, ikke noe salg av dataene dine.",
     "howTitle": "Slik får du Pro",
     "how": [
       "Åpne Innstillinger › SimpleTime Pro i SimpleTime.",
@@ -386,7 +386,7 @@
             "id": "languages",
             "q": "Hvilke språk snakker SimpleTime?",
             "a": [
-              "41 – fra norsk, engelsk og tysk til arabisk, hindi og japansk. Under Innstillinger › Språk kan du velge språket i appen uavhengig av språket på enheten din."
+              "51 – fra norsk, engelsk og tysk til arabisk, hindi og japansk. Under Innstillinger › Språk kan du velge språket i appen uavhengig av språket på enheten din."
             ]
           },
           {
@@ -441,7 +441,7 @@
             "id": "fixed-times",
             "q": "Hva er faste tider?",
             "a": [
-              "Gjentakende tider som undervisning, vakter eller kontortid setter du opp én gang: oppgave, ukedager, start og slutt, hver uke eller annenhver uke, fra en dag du velger, og med sluttdato om du vil. Så snart en tid er over, legger SimpleTime den inn av seg selv – på alle enheter der du åpner SimpleTime, og likevel bare én gang; i etterkant legges tider inn høyst 31 dager tilbake. Du registrerer bare det som kommer i tillegg; du finner det under Innstillinger › Registrering › Faste tider, uten Pro."
+              "Gjentakende tider som undervisning, vakter eller kontortid setter du opp én gang: oppgave, ukedager, start og slutt, hver uke eller annenhver uke, fra en dag du velger, og med sluttdato om du vil. Så snart en tid er over, legger SimpleTime den inn av seg selv – på alle enheter der du åpner SimpleTime, og likevel bare én gang; av seg selv legger SimpleTime inn tider i etterkant høyst 31 dager tilbake. Ligger den første dagen i fortiden, kommer dagene siden da med når du lagrer, opptil ett år tilbake. Du registrerer bare det som kommer i tillegg; du finner det under Innstillinger › Registrering › Faste tider, uten Pro."
             ]
           },
           {
@@ -476,7 +476,7 @@
             "id": "notes",
             "q": "Kan jeg legge til notater på oppføringer?",
             "a": [
-              "Ja, hver oppføring kan ha et notat – hva du jobbet med, eller hvem du jobbet sammen med. Du skriver det når du lager eller redigerer en oppføring i fanen Dag, og mens klokken går, ved å trykke på den pågående oppføringen øverst i fanen Registrering. Notatet ser du når du åpner oppføringen, i infoen til en oppgave under «Alle oppføringer», i delen «Alle oppføringer» i PDF-rapporten og i CSV-eksporten; sikkerhetskopiene tar det med."
+              "Ja, hver oppføring kan ha et notat – hva du jobbet med, eller hvem du jobbet sammen med. Du skriver det når du lager eller redigerer en oppføring i fanen Dag, og mens klokken går, ved å trykke på den pågående oppføringen øverst i fanen Registrering. Notatet ser du i fanen Dag rett under oppføringen, når du åpner oppføringen, i infoen til en oppgave under «Alle oppføringer», i delen «Alle oppføringer» i PDF-rapporten og i CSV-eksporten; sikkerhetskopiene tar det med."
             ]
           },
           {

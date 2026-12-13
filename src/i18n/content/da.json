@@ -58,7 +58,7 @@
         "title": "På alle enheder",
         "points": [
           "iPhone, iPad og Mac, holdt i sync via iCloud eller LaCodea ID",
-          "41 sprog, uafhængigt af sproget på din enhed",
+          "51 sprog, uafhængigt af sproget på din enhed",
           "VoiceOver og Dynamisk tekst overalt"
         ]
       },
@@ -305,7 +305,7 @@
     "terms": "Vilkår for brug (EULA)",
     "privacy": "Privatlivspolitik",
     "freeTitle": "Det forbliver gratis",
-    "freeBody": "Alt, hvad du skal bruge til registreringen: opgaver og underopgaver, faste tider, dagsvisning og tidslinje, diagrammer og statistik, PDF-rapporten og CSV-eksporten, widgets, liveaktiviteten, Kontrolcenter og Siri, synkronisering via iCloud eller LaCodea ID, backupplaner og app-låsen – på 41 sprog. Ingen konto, ingen reklamer, intet salg af dine data.",
+    "freeBody": "Alt, hvad du skal bruge til registreringen: opgaver og underopgaver, faste tider, dagsvisning og tidslinje, diagrammer og statistik, PDF-rapporten og CSV-eksporten, widgets, liveaktiviteten, Kontrolcenter og Siri, synkronisering via iCloud eller LaCodea ID, backupplaner og app-låsen – på 51 sprog. Ingen konto, ingen reklamer, intet salg af dine data.",
     "howTitle": "Sådan får du Pro",
     "how": [
       "Åbn Indstillinger › SimpleTime Pro i SimpleTime.",
@@ -386,7 +386,7 @@
             "id": "languages",
             "q": "Hvilke sprog taler SimpleTime?",
             "a": [
-              "41 – fra dansk, engelsk og tysk til arabisk, hindi og japansk. Under Indstillinger › Sprog kan du vælge appens sprog uafhængigt af sproget på din enhed."
+              "51 – fra dansk, engelsk og tysk til arabisk, hindi og japansk. Under Indstillinger › Sprog kan du vælge appens sprog uafhængigt af sproget på din enhed."
             ]
           },
           {
@@ -441,7 +441,7 @@
             "id": "fixed-times",
             "q": "Hvad er faste tider?",
             "a": [
-              "Tilbagevendende tider som undervisning, vagter eller træffetider opretter du én gang: opgave, ugedage, start og slut, hver uge eller hver anden uge, fra en dag, du vælger, og med en slutdato, hvis du vil. Så snart en tid er forbi, tilføjer SimpleTime den selv som post – på alle enheder, hvor du åbner SimpleTime, og alligevel kun én gang; manglende tider indhentes højst 31 dage bagud. Du registrerer kun det, der kommer oveni; funktionen finder du under Indstillinger › Registrering › Faste tider, uden Pro."
+              "Tilbagevendende tider som undervisning, vagter eller træffetider opretter du én gang: opgave, ugedage, start og slut, hver uge eller hver anden uge, fra en dag, du vælger, og med en slutdato, hvis du vil. Så snart en tid er forbi, tilføjer SimpleTime den selv som post – på alle enheder, hvor du åbner SimpleTime, og alligevel kun én gang; af sig selv indhenter SimpleTime manglende tider højst 31 dage bagud. Ligger den første dag i fortiden, kommer dagene siden da med, når du gemmer – op til et år bagud. Du registrerer kun det, der kommer oveni; funktionen finder du under Indstillinger › Registrering › Faste tider, uden Pro."
             ]
           },
           {
@@ -476,7 +476,7 @@
             "id": "notes",
             "q": "Kan jeg tilføje noter til poster?",
             "a": [
-              "Ja, hver post kan have en note – hvad du arbejdede med, eller hvem du arbejdede sammen med. Du skriver den, når du opretter eller redigerer en post på fanen Dag, eller, mens uret kører, ved at trykke på posten, der kører, øverst på fanen Registrering. Noten ses, når du åbner posten, i en opgaves info under “Alle poster”, i PDF-afsnittet “Alle poster” og i CSV-eksporten; backupper tager den med."
+              "Ja, hver post kan have en note – hvad du arbejdede med, eller hvem du arbejdede sammen med. Du skriver den, når du opretter eller redigerer en post på fanen Dag, eller, mens uret kører, ved at trykke på posten, der kører, øverst på fanen Registrering. Noten ses på fanen Dag lige under posten, når du åbner posten, i en opgaves info under “Alle poster”, i PDF-afsnittet “Alle poster” og i CSV-eksporten; backupper tager den med."
             ]
           },
           {

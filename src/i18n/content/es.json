@@ -58,7 +58,7 @@
         "title": "En todos tus dispositivos",
         "points": [
           "iPhone, iPad y Mac, sincronizados por iCloud o LaCodea ID",
-          "41 idiomas, independientes del idioma del dispositivo",
+          "51 idiomas, independientes del idioma del dispositivo",
           "VoiceOver y texto dinámico en toda la app"
         ]
       },
@@ -305,7 +305,7 @@
     "terms": "Términos de uso (EULA)",
     "privacy": "Política de privacidad",
     "freeTitle": "Lo que sigue siendo gratis",
-    "freeBody": "Todo lo que necesitas para registrar tu tiempo: tareas y subtareas, los horarios fijos, la vista del día y la línea de tiempo, gráficos y estadísticas, el informe PDF y la exportación CSV, los widgets, la actividad en directo, el centro de control y Siri, la sincronización con iCloud o LaCodea ID, los planes de copia de seguridad y el bloqueo de la app – en 41 idiomas. Sin cuenta, sin publicidad, sin venta de tus datos.",
+    "freeBody": "Todo lo que necesitas para registrar tu tiempo: tareas y subtareas, los horarios fijos, la vista del día y la línea de tiempo, gráficos y estadísticas, el informe PDF y la exportación CSV, los widgets, la actividad en directo, el centro de control y Siri, la sincronización con iCloud o LaCodea ID, los planes de copia de seguridad y el bloqueo de la app – en 51 idiomas. Sin cuenta, sin publicidad, sin venta de tus datos.",
     "howTitle": "Cómo conseguir Pro",
     "how": [
       "En SimpleTime, abre Ajustes › SimpleTime Pro.",
@@ -386,7 +386,7 @@
             "id": "languages",
             "q": "¿Qué idiomas habla SimpleTime?",
             "a": [
-              "41 – del español y el inglés al árabe, el hindi y el japonés. En Ajustes › Idioma puedes elegir el idioma de la app, independientemente del idioma de tu dispositivo."
+              "51 – del español y el inglés al árabe, el hindi y el japonés. En Ajustes › Idioma puedes elegir el idioma de la app, independientemente del idioma de tu dispositivo."
             ]
           },
           {
@@ -441,7 +441,7 @@
             "id": "fixed-times",
             "q": "¿Qué son los horarios fijos?",
             "a": [
-              "Los horarios que se repiten, como clases, turnos u horas de atención, los creas una sola vez: tarea, días de la semana, inicio y fin, cada semana o cada dos semanas, a partir del día que elijas y, si quieres, con fecha de fin. En cuanto termina un horario, SimpleTime lo registra por sí solo como entrada – en cada dispositivo en el que abras SimpleTime, y aun así solo una vez; recupera como máximo los últimos 31 días. Solo tienes que registrar lo que se añada; lo encontrarás en Ajustes › Registro › Horarios fijos, sin necesidad de Pro."
+              "Los horarios que se repiten, como clases, turnos u horas de atención, los creas una sola vez: tarea, días de la semana, inicio y fin, cada semana o cada dos semanas, a partir del día que elijas y, si quieres, con fecha de fin. En cuanto termina un horario, SimpleTime lo registra por sí solo como entrada – en cada dispositivo en el que abras SimpleTime, y aun así solo una vez; por sí solo recupera como máximo los últimos 31 días. Si el primer día está en el pasado, los días desde entonces se añaden al guardar, hasta un año atrás. Solo tienes que registrar lo que se añada; lo encontrarás en Ajustes › Registro › Horarios fijos, sin necesidad de Pro."
             ]
           },
           {
@@ -476,7 +476,7 @@
             "id": "notes",
             "q": "¿Puedo añadir notas a las entradas?",
             "a": [
-              "Sí, cada entrada puede llevar una nota – en qué trabajaste o con quién. La escribes al crear o editar una entrada en la pestaña Día y, mientras un registro está en curso, tocándolo arriba en la pestaña Seguimiento. La nota se ve al abrir la entrada, en la info de una tarea en «Todas las entradas», en la sección «Todas las entradas» del PDF y en la exportación CSV; las copias de seguridad la incluyen."
+              "Sí, cada entrada puede llevar una nota – en qué trabajaste o con quién. La escribes al crear o editar una entrada en la pestaña Día y, mientras un registro está en curso, tocándolo arriba en la pestaña Seguimiento. La nota se ve en la pestaña Día justo debajo de la entrada, al abrir la entrada, en la info de una tarea en «Todas las entradas», en la sección «Todas las entradas» del PDF y en la exportación CSV; las copias de seguridad la incluyen."
             ]
           },
           {
@@ -1229,7 +1229,7 @@
     "updated": "Última actualización",
     "summaryTitle": "En resumen",
     "summary": [
-      "SimpleTime funciona con VoiceOver y con texto grande, en 41 idiomas.",
+      "SimpleTime funciona con VoiceOver y con texto grande, en 51 idiomas.",
       "Con cada cambio comprobamos automáticamente que esta web no tenga barreras.",
       "Lo que aún no está bien aparece abajo; y si te encuentras con una barrera, escríbenos."
     ],
@@ -1241,7 +1241,7 @@
           "VoiceOver: los botones, los gráficos y la línea de tiempo tienen etiquetas que VoiceOver lee en voz alta, en todos los idiomas de la app. Además, los gráficos se pueden escuchar con Gráfico de audio: VoiceOver reproduce sus valores como tonos y los lee en voz alta.",
           "Tamaño del texto: el texto sigue el tamaño de iOS hasta los tamaños de accesibilidad más grandes. Donde un texto muy grande taparía los controles – en la cabecera y a lo largo de la línea de tiempo –, solo crece hasta un límite. En los tamaños más grandes, la barra de la tarea en curso muestra el nombre y la duración uno debajo del otro, para que no se corte nada. En Ajustes › Tipografía también puedes ajustar un tamaño de texto propio y texto en negrita solo para SimpleTime.",
           "Movimiento y color: con «Reducir movimiento» activado, SimpleTime suaviza sus animaciones. Distingues las tareas no solo por su color, sino también por su nombre y su símbolo, y los textos están pensados para leerse bien con apariencia clara y oscura.",
-          "Idiomas: la app habla 41 idiomas, con independencia del idioma de tu dispositivo; árabe, hebreo, persa, pastún y urdu, de derecha a izquierda."
+          "Idiomas: la app habla 51 idiomas, con independencia del idioma de tu dispositivo; árabe, hebreo, persa, pastún y urdu, de derecha a izquierda."
         ]
       },
       {

@@ -58,7 +58,7 @@
         "title": "Na svakom uređaju",
         "points": [
           "iPhone, iPad i Mac, usklađeni preko iClouda ili LaCodea ID-a",
-          "41 jezik, neovisno o jeziku uređaja",
+          "51 jezik, neovisno o jeziku uređaja",
           "VoiceOver i Dynamic Type posvuda"
         ]
       },
@@ -305,7 +305,7 @@
     "terms": "Uvjeti korištenja (EULA)",
     "privacy": "Pravila privatnosti",
     "freeTitle": "Što ostaje besplatno",
-    "freeBody": "Sve što ti treba za mjerenje: zadaci i podzadaci, stalni termini, prikaz dana i vremenska crta, dijagrami i statistika, PDF izvještaj i CSV izvoz, widgeti, aktivnost uživo, Kontrolni centar i Siri, sinkronizacija preko iClouda ili LaCodea ID-a, planovi sigurnosnih kopija i zaključavanje aplikacije – na 41 jeziku. Bez računa, bez oglasa, bez prodaje tvojih podataka.",
+    "freeBody": "Sve što ti treba za mjerenje: zadaci i podzadaci, stalni termini, prikaz dana i vremenska crta, dijagrami i statistika, PDF izvještaj i CSV izvoz, widgeti, aktivnost uživo, Kontrolni centar i Siri, sinkronizacija preko iClouda ili LaCodea ID-a, planovi sigurnosnih kopija i zaključavanje aplikacije – na 51 jeziku. Bez računa, bez oglasa, bez prodaje tvojih podataka.",
     "howTitle": "Kako do Proa",
     "how": [
       "U aplikaciji SimpleTime otvori Postavke › SimpleTime Pro.",
@@ -386,7 +386,7 @@
             "id": "languages",
             "q": "Koje jezike govori SimpleTime?",
             "a": [
-              "41 – od engleskog i njemačkog do arapskog, hindskog i japanskog. Pod Postavke › Jezik možeš odabrati jezik aplikacije neovisno o jeziku uređaja."
+              "51 – od engleskog i njemačkog do arapskog, hindskog i japanskog. Pod Postavke › Jezik možeš odabrati jezik aplikacije neovisno o jeziku uređaja."
             ]
           },
           {
@@ -441,7 +441,7 @@
             "id": "fixed-times",
             "q": "Što su stalni termini?",
             "a": [
-              "Termine koji se ponavljaju, poput nastave, smjena ili uredovnog vremena, postaviš samo jednom: zadatak, dane u tjednu, početak i kraj, svaki tjedan ili svaki drugi tjedan, od dana koji odabereš i po želji s datumom završetka. Čim termin prođe, SimpleTime ga sam unosi – na svakom uređaju na kojem otvoriš SimpleTime, a ipak samo jednom; unatrag nadoknađuje najviše 31 dan. Ti mjeriš samo ono što dođe povrh toga; funkciju nalaziš pod Postavke › Mjerenje › Stalni termini, bez Proa."
+              "Termine koji se ponavljaju, poput nastave, smjena ili uredovnog vremena, postaviš samo jednom: zadatak, dane u tjednu, početak i kraj, svaki tjedan ili svaki drugi tjedan, od dana koji odabereš i po želji s datumom završetka. Čim termin prođe, SimpleTime ga sam unosi – na svakom uređaju na kojem otvoriš SimpleTime, a ipak samo jednom; sam unatrag nadoknađuje najviše 31 dan. Ako je prvi dan u prošlosti, pri spremanju se dodaju i dani od tada, do jedne godine unatrag. Ti mjeriš samo ono što dođe povrh toga; funkciju nalaziš pod Postavke › Mjerenje › Stalni termini, bez Proa."
             ]
           },
           {
@@ -476,7 +476,7 @@
             "id": "notes",
             "q": "Mogu li unosima dodati bilješke?",
             "a": [
-              "Da, svaki unos može imati bilješku – na čemu se radilo ili s kim. Dodaješ je kad stvaraš ili uređuješ unos na kartici Dan, a dok sat ide, dodirom na unos u tijeku na vrhu kartice Mjerenje. Bilješku vidiš kad otvoriš unos, u podacima zadatka pod „Svi unosi”, u odjeljku „Svi unosi” PDF izvještaja i u CSV izvozu; sigurnosne kopije je također spremaju."
+              "Da, svaki unos može imati bilješku – na čemu se radilo ili s kim. Dodaješ je kad stvaraš ili uređuješ unos na kartici Dan, a dok sat ide, dodirom na unos u tijeku na vrhu kartice Mjerenje. Bilješku vidiš na kartici Dan odmah ispod unosa, pri otvaranju unosa, u podacima zadatka pod „Svi unosi”, u odjeljku „Svi unosi” PDF izvještaja i u CSV izvozu; sigurnosne kopije je također spremaju."
             ]
           },
           {

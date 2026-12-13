@@ -58,7 +58,7 @@
         "title": "Pe toate dispozitivele",
         "points": [
           "iPhone, iPad și Mac, ținute la zi prin iCloud sau LaCodea ID",
-          "41 de limbi, independent de limba dispozitivului",
+          "51 de limbi, independent de limba dispozitivului",
           "VoiceOver și text dinamic peste tot"
         ]
       },
@@ -305,7 +305,7 @@
     "terms": "Termeni de utilizare (EULA)",
     "privacy": "Politica de confidențialitate",
     "freeTitle": "Ce rămâne gratuit",
-    "freeBody": "Tot ce-ți trebuie ca să-ți înregistrezi timpul: activități și subactivități, Intervale fixe, vizualizarea zilei și cronologia, grafice și statistici, raportul PDF și exportul CSV, widgeturi, activitatea live, Centrul de control și Siri, sincronizarea prin iCloud sau LaCodea ID, planuri de copii de siguranță și blocarea aplicației – în 41 de limbi. Fără cont, fără reclame, fără vânzarea datelor tale.",
+    "freeBody": "Tot ce-ți trebuie ca să-ți înregistrezi timpul: activități și subactivități, Intervale fixe, vizualizarea zilei și cronologia, grafice și statistici, raportul PDF și exportul CSV, widgeturi, activitatea live, Centrul de control și Siri, sincronizarea prin iCloud sau LaCodea ID, planuri de copii de siguranță și blocarea aplicației – în 51 de limbi. Fără cont, fără reclame, fără vânzarea datelor tale.",
     "howTitle": "Cum obții Pro",
     "how": [
       "În SimpleTime, deschide Setări › SimpleTime Pro.",
@@ -386,7 +386,7 @@
             "id": "languages",
             "q": "Ce limbi vorbește SimpleTime?",
             "a": [
-              "41 – de la engleză și germană până la arabă, hindi și japoneză. În Setări › Limbă poți alege limba aplicației independent de limba dispozitivului."
+              "51 – de la engleză și germană până la arabă, hindi și japoneză. În Setări › Limbă poți alege limba aplicației independent de limba dispozitivului."
             ]
           },
           {
@@ -441,7 +441,7 @@
             "id": "fixed-times",
             "q": "Ce sunt intervalele fixe?",
             "a": [
-              "Intervalele care se repetă, precum cursuri, ture sau ore de consultații, le creezi o singură dată: activitatea, zilele săptămânii, începutul și sfârșitul, în fiecare săptămână sau o dată la două săptămâni, de la o zi aleasă de tine și, dacă vrei, cu o dată de încheiere. Imediat ce un interval s-a terminat, SimpleTime îl trece singură ca înregistrare – pe fiecare dispozitiv pe care deschizi SimpleTime și totuși o singură dată; recuperează cel mult 31 de zile în urmă. Tu înregistrezi doar ce vine în plus; găsești funcția în Setări › Înregistrare › Intervale fixe, fără Pro."
+              "Intervalele care se repetă, precum cursuri, ture sau ore de consultații, le creezi o singură dată: activitatea, zilele săptămânii, începutul și sfârșitul, în fiecare săptămână sau o dată la două săptămâni, de la o zi aleasă de tine și, dacă vrei, cu o dată de încheiere. Imediat ce un interval s-a terminat, SimpleTime îl trece singură ca înregistrare – pe fiecare dispozitiv pe care deschizi SimpleTime și totuși o singură dată; de la sine recuperează cel mult 31 de zile în urmă. Dacă prima zi e în trecut, zilele de atunci încoace se adaugă la salvare, până la un an în urmă. Tu înregistrezi doar ce vine în plus; găsești funcția în Setări › Înregistrare › Intervale fixe, fără Pro."
             ]
           },
           {
@@ -476,7 +476,7 @@
             "id": "notes",
             "q": "Pot adăuga note la înregistrări?",
             "a": [
-              "Da, fiecare înregistrare poate avea o notă – la ce ai lucrat sau cu cine. O adaugi când creezi sau editezi o înregistrare în fila Zi ori, cât timp ceasul merge, atingând înregistrarea în curs, sus în fila Înregistrare. Nota o vezi când deschizi înregistrarea, în informațiile unei activități la „Toate înregistrările”, în secțiunea PDF „Toate înregistrările” și în exportul CSV; copiile de siguranță o includ."
+              "Da, fiecare înregistrare poate avea o notă – la ce ai lucrat sau cu cine. O adaugi când creezi sau editezi o înregistrare în fila Zi ori, cât timp ceasul merge, atingând înregistrarea în curs, sus în fila Înregistrare. Nota o vezi în fila Zi chiar sub înregistrare, la deschiderea înregistrării, în informațiile unei activități la „Toate înregistrările”, în secțiunea PDF „Toate înregistrările” și în exportul CSV; copiile de siguranță o includ."
             ]
           },
           {

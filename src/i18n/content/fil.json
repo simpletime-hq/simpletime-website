@@ -58,7 +58,7 @@
         "title": "Sa bawat device",
         "points": [
           "iPhone, iPad at Mac – naka-sync sa pamamagitan ng iCloud o ng LaCodea ID",
-          "41 wika, anuman ang wika ng device mo",
+          "51 wika, anuman ang wika ng device mo",
           "VoiceOver at Dynamic Type sa buong app"
         ]
       },
@@ -305,7 +305,7 @@
     "terms": "Mga tuntunin ng paggamit (EULA)",
     "privacy": "Patakaran sa privacy",
     "freeTitle": "Ang nananatiling libre",
-    "freeBody": "Lahat ng kailangan mo sa pagtatala: mga gawain at subgawain, mga nakatakdang oras, ang tab na Araw at timeline, mga tsart at estadistika, ang ulat na PDF at CSV export, mga widget, ang Live Activity, Control Center at Siri, pag-sync sa pamamagitan ng iCloud o ng LaCodea ID, mga backup plan at ang lock ng app – sa 41 wika. Walang account, walang patalastas, hindi ibinebenta ang datos mo.",
+    "freeBody": "Lahat ng kailangan mo sa pagtatala: mga gawain at subgawain, mga nakatakdang oras, ang tab na Araw at timeline, mga tsart at estadistika, ang ulat na PDF at CSV export, mga widget, ang Live Activity, Control Center at Siri, pag-sync sa pamamagitan ng iCloud o ng LaCodea ID, mga backup plan at ang lock ng app – sa 51 wika. Walang account, walang patalastas, hindi ibinebenta ang datos mo.",
     "howTitle": "Paano makuha ang Pro",
     "how": [
       "Sa SimpleTime, buksan ang Mga setting › SimpleTime Pro.",
@@ -386,7 +386,7 @@
             "id": "languages",
             "q": "Anong mga wika ang alam ng SimpleTime?",
             "a": [
-              "41 – mula Ingles at Aleman hanggang Arabe, Hindi at Hapones. Sa Mga setting › Wika, mapipili mo ang wika ng app nang hiwalay sa wika ng device mo."
+              "51 – mula Ingles at Aleman hanggang Arabe, Hindi at Hapones. Sa Mga setting › Wika, mapipili mo ang wika ng app nang hiwalay sa wika ng device mo."
             ]
           },
           {
@@ -441,7 +441,7 @@
             "id": "fixed-times",
             "q": "Ano ang mga nakatakdang oras?",
             "a": [
-              "Isang beses mo lang itatakda ang mga umuulit na oras gaya ng klase, shift o oras ng konsultasyon: gawain, mga araw ng linggo, simula at katapusan, bawat linggo o bawat 2 linggo, mula sa araw na pipiliin mo at may petsa ng katapusan kung gusto mo. Sa sandaling matapos ang isang oras, kusa itong itatala ng SimpleTime bilang entry – sa bawat device kung saan mo binubuksan ang SimpleTime, pero iisang beses lang ito itatala; hinahabol nito ang hanggang 31 araw pabalik. Ang itatala mo na lang ay ang dagdag; makikita mo ito sa Mga setting › Pagtatala › Mga nakatakdang oras, hindi kailangan ng Pro."
+              "Isang beses mo lang itatakda ang mga umuulit na oras gaya ng klase, shift o oras ng konsultasyon: gawain, mga araw ng linggo, simula at katapusan, bawat linggo o bawat 2 linggo, mula sa araw na pipiliin mo at may petsa ng katapusan kung gusto mo. Sa sandaling matapos ang isang oras, kusa itong itatala ng SimpleTime bilang entry – sa bawat device kung saan mo binubuksan ang SimpleTime, pero iisang beses lang ito itatala; kusa nitong hinahabol ang hanggang 31 araw pabalik. Kung nasa nakaraan ang unang araw, idinadagdag ang mga araw mula noon kapag nag-save ka, hanggang isang taon pabalik. Ang itatala mo na lang ay ang dagdag; makikita mo ito sa Mga setting › Pagtatala › Mga nakatakdang oras, hindi kailangan ng Pro."
             ]
           },
           {
@@ -476,7 +476,7 @@
             "id": "notes",
             "q": "Puwede ba akong maglagay ng tala sa mga entry?",
             "a": [
-              "Oo, puwedeng may tala ang bawat entry – kung ano ang pinagtrabahuhan mo, o kung sino ang kasama mo. Idinadagdag mo ito kapag gumagawa o nagbabago ka ng entry sa tab na Araw, o, habang tumatakbo ang orasan, sa pagpindot sa tumatakbong entry sa itaas ng tab na Pagtatala. Makikita mo ang tala kapag binuksan mo ang entry, sa impormasyon ng gawain sa “Lahat ng entry”, sa bahaging “Lahat ng entry” ng PDF at sa CSV export; kasama rin ito sa mga backup."
+              "Oo, puwedeng may tala ang bawat entry – kung ano ang pinagtrabahuhan mo, o kung sino ang kasama mo. Idinadagdag mo ito kapag gumagawa o nagbabago ka ng entry sa tab na Araw, o, habang tumatakbo ang orasan, sa pagpindot sa tumatakbong entry sa itaas ng tab na Pagtatala. Makikita mo ang tala sa tab na Araw sa mismong ilalim ng entry, kapag binuksan mo ang entry, sa impormasyon ng gawain sa “Lahat ng entry”, sa bahaging “Lahat ng entry” ng PDF at sa CSV export; kasama rin ito sa mga backup."
             ]
           },
           {

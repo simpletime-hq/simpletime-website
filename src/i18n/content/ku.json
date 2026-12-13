@@ -58,7 +58,7 @@
         "title": "Li ser her amûrê",
         "points": [
           "iPhone, iPad û Mac, bi rêya iCloud an LaCodea ID hevdem",
-          "41 ziman, ji zimanê amûra te serbixwe",
+          "51 ziman, ji zimanê amûra te serbixwe",
           "VoiceOver û Dynamic Type di tevahiya sepanê de"
         ]
       },
@@ -305,7 +305,7 @@
     "terms": "Mercên bikaranînê (EULA)",
     "privacy": "Polîtîkaya nihêniyê",
     "freeTitle": "Çi belaş dimîne",
-    "freeBody": "Her tiştê ku ji bo tomarkirinê pêwîst e: kar û bin-kar, Demên sabît, dîmena rojê û xeta demê, nexşe û statîstîk, rapora PDF û derhinartina CSV, widget, Live Activity, Navenda kontrolê û Siri, hevdemkirin bi rêya iCloud an LaCodea ID, planên paşgirê û kilîta sepanê – bi 41 zimanan. Bê hesab, bê reklam, bê firotina daneyên te.",
+    "freeBody": "Her tiştê ku ji bo tomarkirinê pêwîst e: kar û bin-kar, Demên sabît, dîmena rojê û xeta demê, nexşe û statîstîk, rapora PDF û derhinartina CSV, widget, Live Activity, Navenda kontrolê û Siri, hevdemkirin bi rêya iCloud an LaCodea ID, planên paşgirê û kilîta sepanê – bi 51 zimanan. Bê hesab, bê reklam, bê firotina daneyên te.",
     "howTitle": "Tu çawa Pro distînî",
     "how": [
       "Di SimpleTime de Mîheng › SimpleTime Pro veke.",
@@ -386,7 +386,7 @@
             "id": "languages",
             "q": "SimpleTime bi kîjan zimanan diaxive?",
             "a": [
-              "41 – ji Kurdî û Îngilîzî heta Erebî, Hindî û Japonî. Di Mîheng › Ziman de tu dikarî zimanê sepanê ji zimanê amûra xwe serbixwe hilbijêrî."
+              "51 – ji Kurdî û Îngilîzî heta Erebî, Hindî û Japonî. Di Mîheng › Ziman de tu dikarî zimanê sepanê ji zimanê amûra xwe serbixwe hilbijêrî."
             ]
           },
           {
@@ -441,7 +441,7 @@
             "id": "fixed-times",
             "q": "Demên sabît çi ne?",
             "a": [
-              "Demên ku dubare dibin, wek ders, nobet an saetên pêşwaziyê, tu carekê saz dikî: kar, rojên hefteyê, destpêk û dawî, her hefte an her hefteya duyem, ji rojeke ku tu hildibijêrî û heke bixwazî bi dîroka dawiyê. Hema ku demek diqede, SimpleTime bi xwe tomarekê lê zêde dike – li ser her amûra ku tu SimpleTime lê vedikî, û dîsa jî tenê carekê; herî zêde 31 roj paş ve temam dike. Tu tenê tiştê ku lê zêde dibe tomar dikî; tu wê di Mîheng › Tomar › Demên sabît de dibînî, bê Pro."
+              "Demên ku dubare dibin, wek ders, nobet an saetên pêşwaziyê, tu carekê saz dikî: kar, rojên hefteyê, destpêk û dawî, her hefte an her hefteya duyem, ji rojeke ku tu hildibijêrî û heke bixwazî bi dîroka dawiyê. Hema ku demek diqede, SimpleTime bi xwe tomarekê lê zêde dike – li ser her amûra ku tu SimpleTime lê vedikî, û dîsa jî tenê carekê; bi xwe herî zêde 31 roj paş ve temam dike. Heke roja yekem di rabirdûyê de be, gava tu dema sabît tomar dikî, rojên ji hingê ve tên zêdekirin, heta salekê paş ve. Tu tenê tiştê ku lê zêde dibe tomar dikî; tu wê di Mîheng › Tomar › Demên sabît de dibînî, bê Pro."
             ]
           },
           {
@@ -476,7 +476,7 @@
             "id": "notes",
             "q": "Ez dikarim nîşeyan li tomaran zêde bikim?",
             "a": [
-              "Erê, her tomar dikare nîşeyekê hilgire – te li ser çi xebitî, an bi kê re. Tu wê dema ku di beşa „Roj” de tomarekê çêdikî an diguherînî lê zêde dikî, an jî dema demjimêr dimeşe, bi lêdana li tomara ku dimeşe li jorê beşa „Tomar”. Tu nîşeyê dibînî gava tomarê vedikî, di agahiyên karekî de di bin „Hemû tomar” de, di beşa PDF ya „Hemû tomar” de û di derhinartina CSV de; paşgir wê jî digirin."
+              "Erê, her tomar dikare nîşeyekê hilgire – te li ser çi xebitî, an bi kê re. Tu wê dema ku di beşa „Roj” de tomarekê çêdikî an diguherînî lê zêde dikî, an jî dema demjimêr dimeşe, bi lêdana li tomara ku dimeşe li jorê beşa „Tomar”. Tu nîşeyê dibînî di beşa „Roj” de rasterast li binê tomarê, gava tomarê vedikî, di agahiyên karekî de di bin „Hemû tomar” de, di beşa PDF ya „Hemû tomar” de û di derhinartina CSV de; paşgir wê jî digirin."
             ]
           },
           {

@@ -58,7 +58,7 @@
         "title": "Na každém zařízení",
         "points": [
           "iPhone, iPad a Mac, sladěné přes iCloud nebo LaCodea ID",
-          "41 jazyků, nezávisle na jazyce zařízení",
+          "51 jazyků, nezávisle na jazyce zařízení",
           "VoiceOver a Dynamic Type všude"
         ]
       },
@@ -305,7 +305,7 @@
     "terms": "Podmínky použití (EULA)",
     "privacy": "Zásady ochrany osobních údajů",
     "freeTitle": "Co zůstává zdarma",
-    "freeBody": "Všechno, co k zápisu času potřebuješ: úkoly a podúkoly, Pevné časy, přehled dne a časová osa, grafy a statistiky, PDF report a export do CSV, widgety, živá aktivita, Ovládací centrum a Siri, synchronizace přes iCloud nebo LaCodea ID, plány záloh a zámek aplikace – ve 41 jazycích. Bez účtu, bez reklam, bez prodeje tvých dat.",
+    "freeBody": "Všechno, co k zápisu času potřebuješ: úkoly a podúkoly, Pevné časy, přehled dne a časová osa, grafy a statistiky, PDF report a export do CSV, widgety, živá aktivita, Ovládací centrum a Siri, synchronizace přes iCloud nebo LaCodea ID, plány záloh a zámek aplikace – ve 51 jazycích. Bez účtu, bez reklam, bez prodeje tvých dat.",
     "howTitle": "Jak získat Pro",
     "how": [
       "V SimpleTime otevři Nastavení › SimpleTime Pro.",
@@ -386,7 +386,7 @@
             "id": "languages",
             "q": "Jakými jazyky SimpleTime mluví?",
             "a": [
-              "41 – od češtiny a angličtiny po arabštinu, hindštinu a japonštinu. V Nastavení › Jazyk si můžeš zvolit jazyk aplikace nezávisle na jazyce zařízení."
+              "51 – od češtiny a angličtiny po arabštinu, hindštinu a japonštinu. V Nastavení › Jazyk si můžeš zvolit jazyk aplikace nezávisle na jazyce zařízení."
             ]
           },
           {
@@ -441,7 +441,7 @@
             "id": "fixed-times",
             "q": "Co jsou pevné časy?",
             "a": [
-              "Opakující se časy, jako je výuka, směny nebo konzultační hodiny, zadáš jednou: úkol, dny v týdnu, začátek a konec, každý týden nebo jednou za dva týdny, od dne, který si zvolíš, a na přání s datem konce. Jakmile čas uplyne, SimpleTime ho sám zapíše jako záznam – na každém zařízení, kde SimpleTime otevřeš, a přesto jen jednou; zpětně doplní nejvýš 31 dní. Ty zapisuješ už jen to, co přibude navíc; funkci najdeš v Nastavení › Zápis › Pevné časy a Pro k ní nepotřebuješ."
+              "Opakující se časy, jako je výuka, směny nebo konzultační hodiny, zadáš jednou: úkol, dny v týdnu, začátek a konec, každý týden nebo jednou za dva týdny, od dne, který si zvolíš, a na přání s datem konce. Jakmile čas uplyne, SimpleTime ho sám zapíše jako záznam – na každém zařízení, kde SimpleTime otevřeš, a přesto jen jednou; sám zpětně doplní nejvýš 31 dní. Pokud je první den v minulosti, přibudou při uložení i dny od té doby, až rok zpětně. Ty zapisuješ už jen to, co přibude navíc; funkci najdeš v Nastavení › Zápis › Pevné časy a Pro k ní nepotřebuješ."
             ]
           },
           {
@@ -476,7 +476,7 @@
             "id": "notes",
             "q": "Můžu k záznamům přidat poznámky?",
             "a": [
-              "Ano, každý záznam může mít poznámku – na čem jsi pracoval nebo s kým. Přidáš ji při vytváření nebo úpravě záznamu na kartě Den; když hodiny běží, také klepnutím na běžící záznam nahoře na kartě Zápis. Poznámku uvidíš, když záznam otevřeš, v informacích o úkolu v části „Všechny záznamy“, v části „Všechny záznamy“ v PDF a v exportu CSV; zálohy ji obsahují také."
+              "Ano, každý záznam může mít poznámku – na čem jsi pracoval nebo s kým. Přidáš ji při vytváření nebo úpravě záznamu na kartě Den; když hodiny běží, také klepnutím na běžící záznam nahoře na kartě Zápis. Poznámku uvidíš na kartě Den hned pod záznamem, při otevření záznamu, v informacích o úkolu v části „Všechny záznamy“, v části „Všechny záznamy“ v PDF a v exportu CSV; zálohy ji obsahují také."
             ]
           },
           {

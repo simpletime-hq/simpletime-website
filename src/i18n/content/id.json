@@ -58,7 +58,7 @@
         "title": "Di setiap perangkat",
         "points": [
           "iPhone, iPad, dan Mac, selaras lewat iCloud atau LaCodea ID",
-          "41 bahasa, terlepas dari bahasa perangkat Anda",
+          "51 bahasa, terlepas dari bahasa perangkat Anda",
           "VoiceOver dan Dynamic Type di mana-mana"
         ]
       },
@@ -305,7 +305,7 @@
     "terms": "Ketentuan penggunaan (EULA)",
     "privacy": "Kebijakan privasi",
     "freeTitle": "Yang tetap gratis",
-    "freeBody": "Semua yang Anda perlukan untuk mencatat: tugas dan subtugas, Jadwal tetap, tampilan hari dan linimasa, diagram dan statistik, laporan PDF dan ekspor CSV, widget, Aktivitas Langsung, Pusat Kontrol dan Siri, sinkronisasi lewat iCloud atau LaCodea ID, rencana cadangan, dan kunci aplikasi – dalam 41 bahasa. Tanpa akun, tanpa iklan, data Anda tidak dijual.",
+    "freeBody": "Semua yang Anda perlukan untuk mencatat: tugas dan subtugas, Jadwal tetap, tampilan hari dan linimasa, diagram dan statistik, laporan PDF dan ekspor CSV, widget, Aktivitas Langsung, Pusat Kontrol dan Siri, sinkronisasi lewat iCloud atau LaCodea ID, rencana cadangan, dan kunci aplikasi – dalam 51 bahasa. Tanpa akun, tanpa iklan, data Anda tidak dijual.",
     "howTitle": "Cara mendapatkan Pro",
     "how": [
       "Di SimpleTime, buka Pengaturan › SimpleTime Pro.",
@@ -386,7 +386,7 @@
             "id": "languages",
             "q": "SimpleTime tersedia dalam bahasa apa saja?",
             "a": [
-              "41 – dari bahasa Inggris dan Jerman hingga Arab, Hindi, dan Jepang. Di Pengaturan › Bahasa, Anda bisa memilih bahasa aplikasi terlepas dari bahasa perangkat Anda."
+              "51 – dari bahasa Inggris dan Jerman hingga Arab, Hindi, dan Jepang. Di Pengaturan › Bahasa, Anda bisa memilih bahasa aplikasi terlepas dari bahasa perangkat Anda."
             ]
           },
           {
@@ -441,7 +441,7 @@
             "id": "fixed-times",
             "q": "Apa itu jadwal tetap?",
             "a": [
-              "Waktu yang berulang seperti kelas, shift, atau jam konsultasi cukup diatur sekali: tugas, hari dalam seminggu, waktu mulai dan selesai, setiap minggu atau dua minggu sekali, mulai dari hari pilihan Anda, dan dengan tanggal berakhir jika Anda mau. Begitu suatu jadwal berlalu, SimpleTime mencatatnya sendiri – di setiap perangkat tempat Anda membuka SimpleTime, namun tetap hanya sekali; jadwal yang terlewat dicatat susulan paling jauh 31 hari ke belakang. Anda tinggal mencatat tambahannya; fitur ini ada di Pengaturan › Pencatatan › Jadwal tetap, tanpa perlu Pro."
+              "Waktu yang berulang seperti kelas, shift, atau jam konsultasi cukup diatur sekali: tugas, hari dalam seminggu, waktu mulai dan selesai, setiap minggu atau dua minggu sekali, mulai dari hari pilihan Anda, dan dengan tanggal berakhir jika Anda mau. Begitu suatu jadwal berlalu, SimpleTime mencatatnya sendiri – di setiap perangkat tempat Anda membuka SimpleTime, namun tetap hanya sekali; jadwal yang terlewat otomatis dicatat susulan paling jauh 31 hari ke belakang. Jika hari pertama berada di masa lalu, hari-hari sejak itu ditambahkan saat Anda menyimpan, hingga setahun ke belakang. Anda tinggal mencatat tambahannya; fitur ini ada di Pengaturan › Pencatatan › Jadwal tetap, tanpa perlu Pro."
             ]
           },
           {
@@ -476,7 +476,7 @@
             "id": "notes",
             "q": "Bisakah saya menambahkan catatan pada entri?",
             "a": [
-              "Bisa, setiap entri dapat diberi catatan – apa yang Anda kerjakan, atau dengan siapa Anda bekerja. Anda menambahkannya saat membuat atau mengubah entri di tab Hari, atau, selama jam berjalan, dengan mengetuk entri yang sedang berjalan di bagian atas tab Pencatatan. Catatannya terlihat saat Anda membuka entri itu, di info tugas pada “Semua catatan”, di bagian PDF “Semua catatan”, dan di ekspor CSV; cadangan juga ikut menyimpannya."
+              "Bisa, setiap entri dapat diberi catatan – apa yang Anda kerjakan, atau dengan siapa Anda bekerja. Anda menambahkannya saat membuat atau mengubah entri di tab Hari, atau, selama jam berjalan, dengan mengetuk entri yang sedang berjalan di bagian atas tab Pencatatan. Catatannya terlihat di tab Hari tepat di bawah entri, saat Anda membuka entri itu, di info tugas pada “Semua catatan”, di bagian PDF “Semua catatan”, dan di ekspor CSV; cadangan juga ikut menyimpannya."
             ]
           },
           {

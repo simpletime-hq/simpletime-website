@@ -14,6 +14,8 @@ interface Props {
 // 18:05, 9:02 so far today.
 const { lang } = Astro.props;
 const t = useTranslations(lang);
+// „seit 18:05“, „18:05 óta“, „18:05から“: the time sits where the language puts it, as in the app.
+const [sinceBefore, sinceAfter = ''] = t('widget.since').split('{time}');
 
 const ELAPSED = 42 * 60 + 5;
 
@@ -51,7 +53,7 @@ const barCss = DAYS.map((d, i) => `.hs-bar-${i}{height:${Math.max(6, (d.minutes 
         </div>
         <span class="hs-small__name">{t('live.task')}</span>
         <span class="hs-small__timer" dir="ltr" data-live-timer>0:42:05</span>
-        <span class="hs-small__since">{t('widget.since')} <span dir="ltr">18:05</span></span>
+        <span class="hs-small__since">{sinceBefore}<span dir="ltr">18:05</span>{sinceAfter}</span>
       </div>
     </div>
 

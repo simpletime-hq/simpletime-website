@@ -7,7 +7,7 @@
         "id": "tracking",
         "title": "Időmérés",
         "points": [
-          "Egy koppintás indít és állít – az appban, a kezdőképernyőről, a Vezérlőközpontból, az iPhone keresőjéből vagy Sirivel",
+          "Egy koppintás indít és állít – az appban, a Főképernyőről, a Vezérlőközpontból, az iPhone keresőjéből vagy Sirivel",
           "Fix időpontok: a tanórákat vagy a műszakokat elég egyszer felvenned – a SimpleTime minden héten magától bejegyzi őket",
           "Feladatok alfeladatokkal, olyan mélyen egymásba ágyazva, amilyen a munkád",
           "Elfelejtetted elindítani? Vedd fel az időt utólag, és módosítsd, amikor csak akarod",
@@ -47,8 +47,8 @@
         "id": "widgets",
         "title": "Widgetek és Siri",
         "points": [
-          "Ma, futó feladat és hét a kezdőképernyőn",
-          "A futó idő a zárolt képernyőn és a Dynamic Islanden",
+          "Ma, futó feladat és hét a Főképernyőn",
+          "A futó idő a zárolási képernyőn és a Dynamic Islanden",
           "Kapcsoló a Vezérlőközpontban, amely elindítja és leállítja a mérést",
           "Siri és Parancsok: indítsd el, állítsd le, vagy kérdezd meg, mi fut éppen"
         ]
@@ -111,7 +111,7 @@
     },
     "devices": {
       "title": "Minden készülékeden.",
-      "subtitle": "Az iPhone, az iPad és a Mac szinkronban marad az iClouddal vagy a LaCodea ID-val – az óra pedig tovább fut a zárolt képernyőn, a Dynamic Islanden és a csuklódon."
+      "subtitle": "Az iPhone, az iPad és a Mac szinkronban marad az iClouddal vagy a LaCodea ID-val – az óra pedig tovább fut a zárolási képernyőn, a Dynamic Islanden és a csuklódon."
     },
     "showcase": [
       {
@@ -259,7 +259,7 @@
       {
         "id": "widget",
         "title": "Gyorsindító widget",
-        "body": "Te döntöd el, mely feladatok kerüljenek rá. Egy koppintás a kezdőképernyőn elindítja őket."
+        "body": "Te döntöd el, mely feladatok kerüljenek rá. Egy koppintás a Főképernyőn elindítja őket."
       },
       {
         "id": "style",
@@ -420,7 +420,7 @@
             "id": "keeps-running",
             "q": "Tovább fut az óra, ha bezárom a SimpleTime-ot?",
             "a": [
-              "Igen. A SimpleTime megjegyzi, mikor indítottál, és ebből számolja az időtartamot – a mérés akkor is tovább fut, ha bezárod az appot, zárolod vagy újraindítod az iPhone-odat. A zárolt képernyőn és a Dynamic Islanden az élő tevékenység mutatja a futó időt egy gombbal, amellyel le is állíthatod, az emlékeztetőid pedig bezárt app mellett is megérkeznek."
+              "Igen. A SimpleTime megjegyzi, mikor indítottál, és ebből számolja az időtartamot – a mérés akkor is tovább fut, ha bezárod az appot, zárolod vagy újraindítod az iPhone-odat. A zárolási képernyőn és a Dynamic Islanden az élő tevékenység mutatja a futó időt egy gombbal, amellyel le is állíthatod, az emlékeztetőid pedig bezárt app mellett is megérkeznek."
             ]
           },
           {
@@ -552,14 +552,14 @@
             "id": "widgets",
             "q": "Milyen widgetek vannak?",
             "a": [
-              "A kezdőképernyőre: Ma, Futó feladat és Hét – a Ma és a Futó feladat indító és leállító gombokkal. A zárolt képernyőre: mi fut, és mióta. A Vezérlőközpontba pedig ott az „Időmérés” kapcsoló. Amíg egy feladat fut, egy élő tevékenység mutatja a zárolt képernyőn és a Dynamic Islanden, egy gombbal, amellyel leállíthatod. A SimpleTime Próval egy gyorsindító widgetet is kapsz, amelyet a saját feladataiddal töltesz meg."
+              "A Főképernyőre: Ma, Futó feladat és Hét – a Ma és a Futó feladat indító és leállító gombokkal. A zárolási képernyőre: mi fut, és mióta. A Vezérlőközpontba pedig ott az „Időmérés” kapcsoló. Amíg egy feladat fut, egy élő tevékenység mutatja a zárolási képernyőn és a Dynamic Islanden, egy gombbal, amellyel leállíthatod. A SimpleTime Próval egy gyorsindító widgetet is kapsz, amelyet a saját feladataiddal töltesz meg."
             ]
           },
           {
             "id": "without-opening",
             "q": "Elindíthatom a mérést az app megnyitása nélkül?",
             "a": [
-              "Igen, többféleképpen is. Tartsd az ujjad az alkalmazásikonon, és leállíthatod, ami fut, vagy elindíthatod valamelyik feladatodat. Írd be egy feladat nevét az iPhone keresőjébe, és koppints rá. Vagy használj widgetet, a Sirit vagy az „Időmérés” kapcsolót – a Vezérlőközpontban, a zárolt képernyőn vagy az iPhone 15 Prótól kezdve a Művelet gombon –, a SimpleTime Próval pedig az Apple Watchodat."
+              "Igen, többféleképpen is. Tartsd az ujjad az alkalmazásikonon, és leállíthatod, ami fut, vagy elindíthatod valamelyik feladatodat. Írd be egy feladat nevét az iPhone keresőjébe, és koppints rá. Vagy használj widgetet, a Sirit vagy az „Időmérés” kapcsolót – a Vezérlőközpontban, a zárolási képernyőn vagy az iPhone 15 Prótól kezdve a Művelet gombon –, a SimpleTime Próval pedig az Apple Watchodat."
             ]
           },
           {

@@ -7,7 +7,7 @@
         "id": "tracking",
         "title": "Registrering",
         "points": [
-          "Ett trykk starter og stopper – i appen, fra hjemskjermen, fra Kontrollsenter, fra søket på iPhone eller med Siri",
+          "Ett trykk starter og stopper – i appen, fra Hjem-skjermen, fra Kontrollsenter, fra søket på iPhone eller med Siri",
           "Faste tider: sett opp undervisning eller vakter én gang – SimpleTime legger dem inn av seg selv hver uke",
           "Oppgaver med underoppgaver, i like mange nivåer som arbeidet ditt har",
           "Glemte du å starte? Legg inn tiden etterpå, og endre den når du vil",
@@ -47,7 +47,7 @@
         "id": "widgets",
         "title": "Widgeter og Siri",
         "points": [
-          "I dag, oppgaven som går, og uken på hjemskjermen",
+          "I dag, oppgaven som går, og uken på Hjem-skjermen",
           "Tiden som går på låst skjerm og i Dynamic Island",
           "En bryter i Kontrollsenter som starter og stopper registreringen",
           "Siri og snarveier: start, stopp eller spør hva som går"
@@ -259,7 +259,7 @@
       {
         "id": "widget",
         "title": "Hurtigstart-widget",
-        "body": "Du bestemmer hvilke oppgaver som ligger på den. Ett trykk på hjemskjermen starter dem."
+        "body": "Du bestemmer hvilke oppgaver som ligger på den. Ett trykk på Hjem-skjermen starter dem."
       },
       {
         "id": "style",
@@ -552,7 +552,7 @@
             "id": "widgets",
             "q": "Hvilke widgeter finnes?",
             "a": [
-              "For hjemskjermen: «I dag», «Oppgave som går» og «Uke» – «I dag» og «Oppgave som går» med knapper for å starte og stoppe. For låst skjerm: hva som går, og hvor lenge. I tillegg finnes bryteren «Tidsregistrering» for Kontrollsenter. Mens en oppgave går, viser en Live-aktivitet den på låst skjerm og i Dynamic Island, med en knapp for å stoppe. Med SimpleTime Pro får du også en widget for hurtigstart som du fyller med dine egne oppgaver."
+              "For Hjem-skjermen: «I dag», «Oppgave som går» og «Uke» – «I dag» og «Oppgave som går» med knapper for å starte og stoppe. For låst skjerm: hva som går, og hvor lenge. I tillegg finnes bryteren «Tidsregistrering» for Kontrollsenter. Mens en oppgave går, viser en Live-aktivitet den på låst skjerm og i Dynamic Island, med en knapp for å stoppe. Med SimpleTime Pro får du også en widget for hurtigstart som du fyller med dine egne oppgaver."
             ]
           },
           {

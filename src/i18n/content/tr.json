@@ -1,7 +1,7 @@
 {
   "store": {
     "lead": "SimpleTime zamanının nereye gittiğini kaydeder. Tek dokunuş başlatır, tek dokunuş durdurur.",
-    "promise": "Hesap gerekmez, reklam yok. Saatlerin cihazında kalır – istersen kendi iCloud’unda ya da LaCodea ID’de de.",
+    "promise": "Hesap gerekmez, reklam yok. Saatlerin aygıtında kalır – istersen kendi iCloud’unda ya da LaCodea ID’de de.",
     "sections": [
       {
         "id": "tracking",
@@ -40,7 +40,7 @@
         "points": [
           "Bölümlerini kendin seçip sıraladığın bir PDF rapor",
           "Excel ve Numbers için CSV",
-          "Yedekleme planları: otomatik olarak iCloud Drive’a, Dropbox ya da Google Drive gibi Dosyalar uygulamasındaki bir klasöre, kendi sunucuna ya da cihaza – istersen parolayla şifreli"
+          "Yedekleme planları: otomatik olarak iCloud Drive’a, Dropbox ya da Google Drive gibi Dosyalar uygulamasındaki bir klasöre, kendi sunucuna ya da aygıta – istersen parolayla şifreli"
         ]
       },
       {
@@ -55,10 +55,10 @@
       },
       {
         "id": "devices",
-        "title": "Tüm cihazlarında",
+        "title": "Tüm aygıtlarında",
         "points": [
           "iPhone, iPad ve Mac, iCloud ya da LaCodea ID üzerinden eşzamanlı",
-          "Cihazının dilinden bağımsız 51 dil",
+          "Aygıtının dilinden bağımsız 51 dil",
           "Uygulamanın tamamında VoiceOver ve dinamik yazı tipi"
         ]
       },
@@ -67,11 +67,11 @@
         "title": "Verilerin",
         "points": [
           "Face ID, Touch ID ya da kendi kodunla uygulama kilidi",
-          "Verilerinin nerede duracağını sen seçersin: yalnızca bu cihazda, iCloud’unda ya da uçtan uca şifrelenmiş olarak LaCodea ID’de",
+          "Verilerinin nerede duracağını sen seçersin: yalnızca bu aygıtta, iCloud’unda ya da uçtan uca şifrelenmiş olarak LaCodea ID’de",
           "Gizlilik tek sayfada: tüm izinlere ve verilerine genel bakış",
           "İstersen LaCodea ID, tüm LaCodea uygulamaları için tek hesap – SimpleTime onsuz da çalışır",
           "Reklam yok, verilerin satılmaz – hesap olmadan bize yalnızca anonim çökme raporları ve kullanım istatistikleri gelir, onları da kapatabilirsin",
-          "Her şeyi tek seferde sil – cihazda, iCloud'da ve yedeklerde"
+          "Her şeyi tek seferde sil – aygıtta, iCloud'da ve yedeklerde"
         ]
       }
     ],
@@ -110,7 +110,7 @@
       "tracking": "Nerede olursan ol, başlat."
     },
     "devices": {
-      "title": "Tüm cihazlarında.",
+      "title": "Tüm aygıtlarında.",
       "subtitle": "iPhone, iPad ve Mac iCloud ya da LaCodea ID üzerinden eşzamanlı kalır; süre kilitli ekranda, Dynamic Island'da ve bileğinde işlemeye devam eder."
     },
     "showcase": [
@@ -310,7 +310,7 @@
     "how": [
       "SimpleTime'da Ayarlar › SimpleTime Pro'yu aç.",
       "Aylık, Yıllık ya da Ömür boyu seçeneğini seç – ödemeyi Apple Hesabın üzerinden yaparsın.",
-      "Pro hemen açılır – aynı Apple Hesabı'nı kullanan tüm cihazlarında."
+      "Pro hemen açılır – aynı Apple Hesabı'nı kullanan tüm aygıtlarında."
     ],
     "faqTitle": "Pro hakkında sorular",
     "ctaTitle": "Ücretsiz başla.",
@@ -365,14 +365,14 @@
             "id": "lacodea-id",
             "q": "LaCodea ID nedir?",
             "a": [
-              "LaCodea ID, LaCodea’nın tüm uygulamaları için isteğe bağlı hesabımızdır. Ayarların en üstünden giriş yaparsın – Apple ile, bir geçiş anahtarıyla ya da e-postayla gelen bir kodla. Böylece LaCodea ID üzerinden uçtan uca şifrelenmiş olarak eşzamanlayabilirsin ve SimpleTime Pro satın alımın, giriş yaptığın her cihazda geçerli olur; ama SimpleTime, LaCodea ID olmadan da sorunsuz çalışır."
+              "LaCodea ID, LaCodea’nın tüm uygulamaları için isteğe bağlı hesabımızdır. Ayarların en üstünden giriş yaparsın – Apple ile, bir geçiş anahtarıyla ya da e-postayla gelen bir kodla. Böylece LaCodea ID üzerinden uçtan uca şifrelenmiş olarak eşzamanlayabilirsin ve SimpleTime Pro satın alımın, giriş yaptığın her aygıtta geçerli olur; ama SimpleTime, LaCodea ID olmadan da sorunsuz çalışır."
             ]
           },
           {
             "id": "devices",
-            "q": "SimpleTime hangi cihazlarda çalışır?",
+            "q": "SimpleTime hangi aygıtlarda çalışır?",
             "a": [
-              "iOS 26 veya iPadOS 26 ya da sonraki bir sürümün yüklü olduğu iPhone ve iPad'de, ayrıca macOS 26 ya da sonraki bir sürümün yüklü olduğu Mac'lerde. Apple Watch uygulaması SimpleTime Pro'nun parçasıdır ve watchOS 26 gerektirir. Ayarlar › Veriler ve eşzamanlama bölümünde iCloud'u ya da LaCodea ID'yi seçersen kayıtların, sırasıyla aynı Apple Hesabı ya da aynı LaCodea ID ile kullandığın tüm cihazlarında eşzamanlanır."
+              "iOS 26 veya iPadOS 26 ya da sonraki bir sürümün yüklü olduğu iPhone ve iPad'de, ayrıca macOS 26 ya da sonraki bir sürümün yüklü olduğu Mac'lerde. Apple Watch uygulaması SimpleTime Pro'nun parçasıdır ve watchOS 26 gerektirir. Ayarlar › Veriler ve eşzamanlama bölümünde iCloud'u ya da LaCodea ID'yi seçersen kayıtların, sırasıyla aynı Apple Hesabı ya da aynı LaCodea ID ile kullandığın tüm aygıtlarında eşzamanlanır."
             ]
           },
           {
@@ -386,14 +386,14 @@
             "id": "languages",
             "q": "SimpleTime hangi dilleri konuşuyor?",
             "a": [
-              "51 dil – Türkçe ve İngilizceden Arapçaya, Hintçeye ve Japoncaya. Ayarlar › Dil bölümünde uygulamanın dilini cihazının dilinden bağımsız olarak seçebilirsin."
+              "51 dil – Türkçe ve İngilizceden Arapçaya, Hintçeye ve Japoncaya. Ayarlar › Dil bölümünde uygulamanın dilini aygıtının dilinden bağımsız olarak seçebilirsin."
             ]
           },
           {
             "id": "offline",
             "q": "SimpleTime çevrimdışı çalışır mı?",
             "a": [
-              "Evet. Kayıt, gün görünümü, grafikler ve raporlar bağlantı olmadan da çalışır. Eşzamanlama, kendi sunucuna alınan yedekler, LaCodea ID ile giriş, Pro satın alma ve bir yer için adres arama ise bağlantı gerektirir. Yarım kalanları SimpleTime sonradan tamamlar – eşzamanlamayı cihazın yeniden çevrimiçi olur olmaz, kaçırılan bir yedeği ise uygulamayı bir sonraki açtığında."
+              "Evet. Kayıt, gün görünümü, grafikler ve raporlar bağlantı olmadan da çalışır. Eşzamanlama, kendi sunucuna alınan yedekler, LaCodea ID ile giriş, Pro satın alma ve bir yer için adres arama ise bağlantı gerektirir. Yarım kalanları SimpleTime sonradan tamamlar – eşzamanlamayı aygıtın yeniden çevrimiçi olur olmaz, kaçırılan bir yedeği ise uygulamayı bir sonraki açtığında."
             ]
           }
         ]
@@ -441,7 +441,7 @@
             "id": "fixed-times",
             "q": "Sabit saatler nedir?",
             "a": [
-              "Dersler, vardiyalar ya da görüşme saatleri gibi tekrarlanan zamanları bir kez oluşturursun: görev, haftanın günleri, başlangıç ve bitiş, her hafta ya da iki haftada bir, seçtiğin bir günden itibaren ve istersen bir bitiş tarihiyle. Bir zaman sona erer ermez SimpleTime onu kendiliğinden kayıt olarak ekler – SimpleTime’ı açtığın her cihazda ve yine de yalnızca bir kez; kaçırılanlar kendiliğinden en fazla 31 gün geriye kadar eklenir. İlk gün geçmişteyse, o günden bu yana geçen günler kaydettiğinde bir yıl geriye kadar eklenir. Sen yalnızca fazladan olanları kaydedersin; bunu Pro gerekmeden Ayarlar › Takip › Sabit saatler bölümünde bulursun."
+              "Dersler, vardiyalar ya da görüşme saatleri gibi tekrarlanan zamanları bir kez oluşturursun: görev, haftanın günleri, başlangıç ve bitiş, her hafta ya da iki haftada bir, seçtiğin bir günden itibaren ve istersen bir bitiş tarihiyle. Bir zaman sona erer ermez SimpleTime onu kendiliğinden kayıt olarak ekler – SimpleTime’ı açtığın her aygıtta ve yine de yalnızca bir kez; kaçırılanlar kendiliğinden en fazla 31 gün geriye kadar eklenir. İlk gün geçmişteyse, o günden bu yana geçen günler kaydettiğinde bir yıl geriye kadar eklenir. Sen yalnızca fazladan olanları kaydedersin; bunu Pro gerekmeden Ayarlar › Takip › Sabit saatler bölümünde bulursun."
             ]
           },
           {
@@ -490,7 +490,7 @@
             "id": "time-zone",
             "q": "Başka bir saat dilimine gittim – kayıtlarım neden farklı saatlerde görünüyor?",
             "a": [
-              "SimpleTime varsayılan olarak her kaydı, cihazının şu anda bulunduğu saat diliminde gösterir – Apple’ın Takvim uygulaması gibi: New York’ta saat 9’da kaydettiğin şey Berlin’de saat 15’te görünür. Bunun yerine Ayarlar › Saat Dilimi bölümünde “Kaydın saat dilimi” seçeneğini seçebilirsin: o zaman her kayıt, onu kaydettiğin saatle ve günde görünür – saatlerin ve toplamların yer aldığı her yerde. Süre her iki durumda da aynı kalır; 4.7’den önceki sürümlerden gelen kayıtlar her zaman cihazın saat diliminde görünür."
+              "SimpleTime varsayılan olarak her kaydı, aygıtının şu anda bulunduğu saat diliminde gösterir – Apple’ın Takvim uygulaması gibi: New York’ta saat 9’da kaydettiğin şey Berlin’de saat 15’te görünür. Bunun yerine Ayarlar › Saat Dilimi bölümünde “Kaydın saat dilimi” seçeneğini seçebilirsin: o zaman her kayıt, onu kaydettiğin saatle ve günde görünür – saatlerin ve toplamların yer aldığı her yerde. Süre her iki durumda da aynı kalır; 4.7’den önceki sürümlerden gelen kayıtlar her zaman aygıtın saat diliminde görünür."
             ]
           }
         ]
@@ -599,75 +599,75 @@
         "items": [
           {
             "id": "sync",
-            "q": "SimpleTime cihazlarım arasında eşzamanlanıyor mu?",
+            "q": "SimpleTime aygıtlarım arasında eşzamanlanıyor mu?",
             "a": [
-              "Evet, iCloud ya da LaCodea ID üzerinden – bunu her cihazda Ayarlar › Veriler ve eşzamanlama bölümünde seçersin. iCloud kullanıldığında, iCloud’u seçtiğin ve aynı Apple Hesabı ile oturum açtığın her cihaz eşzamanlanır; ne zaman yapılacağına sistem karar verir. Eşzamanlama zorla başlatılamaz – “Şimdi eşzamanla” bu durumda hesabı ve bağlantıyı denetler, aynı sayfa da son eşzamanlamanın ne zaman olduğunu gösterir.",
-              "LaCodea ID kullanıldığında, başka bir Apple Hesabı olsa bile aynı LaCodea ID ile giriş yaptığın ve onu seçtiğin her cihaz eşzamanlanır – uçtan uca şifrelenmiş olarak ve SimpleTime iki cihazda da açıksa birkaç saniye içinde."
+              "Evet, iCloud ya da LaCodea ID üzerinden – bunu her aygıtta Ayarlar › Veriler ve eşzamanlama bölümünde seçersin. iCloud kullanıldığında, iCloud’u seçtiğin ve aynı Apple Hesabı ile oturum açtığın her aygıt eşzamanlanır; ne zaman yapılacağına sistem karar verir. Eşzamanlama zorla başlatılamaz – “Şimdi eşzamanla” bu durumda hesabı ve bağlantıyı denetler, aynı sayfa da son eşzamanlamanın ne zaman olduğunu gösterir.",
+              "LaCodea ID kullanıldığında, başka bir Apple Hesabı olsa bile aynı LaCodea ID ile giriş yaptığın ve onu seçtiğin her aygıt eşzamanlanır – uçtan uca şifrelenmiş olarak ve SimpleTime iki aygıtta da açıksa birkaç saniye içinde."
             ]
           },
           {
             "id": "sync-trouble",
-            "q": "Kayıtlarım diğer cihazda görünmüyor – ne yapabilirim?",
+            "q": "Kayıtlarım diğer aygıtta görünmüyor – ne yapabilirim?",
             "a": [
-              "Her iki cihazda da Ayarlar › Veriler ve eşzamanlama bölümüne bak: ikisinde de aynı yer seçili olmalı – aynı Apple Hesabı ile iCloud ya da aynı hesapla giriş yapılmış LaCodea ID. Orada bir geçişin ancak daha sonra geçerli olacağı yazıyorsa SimpleTime’ı tamamen kapatıp yeniden aç; ayrıca uygulamayı tüm cihazlarında güncel tut.",
-              "iCloud ile, ayarlardaki Eşzamanlama bölümünde bulunan “Son eşzamanlama” en son ne zaman veri aktarıldığını gösterir; “Eşzamanlamayı denetle” ise hesabı ve bağlantıyı kontrol eder ve bir sorun varsa nedenini söyler – örneğin iCloud depolama alanının dolu olması. LaCodea ID ile “Veriler ve eşzamanlama” sayfası, değişikliklerin bağlantı bekleyip beklemediğini, başka bir hesabın giriş yapmış olup olmadığını ya da cihazın kurtarma anahtarına ihtiyacı olup olmadığını gösterir. Bu işe yaramazsa [bize yaz](@contact)."
+              "Her iki aygıtta da Ayarlar › Veriler ve eşzamanlama bölümüne bak: ikisinde de aynı yer seçili olmalı – aynı Apple Hesabı ile iCloud ya da aynı hesapla giriş yapılmış LaCodea ID. Orada bir geçişin ancak daha sonra geçerli olacağı yazıyorsa SimpleTime’ı tamamen kapatıp yeniden aç; ayrıca uygulamayı tüm aygıtlarında güncel tut.",
+              "iCloud ile, ayarlardaki Eşzamanlama bölümünde bulunan “Son eşzamanlama” en son ne zaman veri aktarıldığını gösterir; “Eşzamanlamayı denetle” ise hesabı ve bağlantıyı kontrol eder ve bir sorun varsa nedenini söyler – örneğin iCloud depolama alanının dolu olması. LaCodea ID ile “Veriler ve eşzamanlama” sayfası, değişikliklerin bağlantı bekleyip beklemediğini, başka bir hesabın giriş yapmış olup olmadığını ya da aygıtın kurtarma anahtarına ihtiyacı olup olmadığını gösterir. Bu işe yaramazsa [bize yaz](@contact)."
             ]
           },
           {
             "id": "without-icloud",
             "q": "SimpleTime'ı iCloud olmadan kullanabilir miyim?",
             "a": [
-              "Evet. Ayarlar › Veriler ve eşzamanlama bölümünde “Yalnızca bu aygıtta” seçeneğini seç – o zaman verilerin bu tek cihazda kalır. Bu durumda yedekler daha da önemlidir: bir yedekleme planı onları otomatik olarak kaydeder, örneğin Dosyalar uygulamasındaki bir klasöre ya da kendi sunucuna. iCloud olmadan da birden fazla cihazı eşzamanlamak istersen orada LaCodea ID’yi seç; iCloud Anahtar Zinciri’nin bulunmadığı bir cihaz o zaman kurtarma anahtarını bir kez ister."
+              "Evet. Ayarlar › Veriler ve eşzamanlama bölümünde “Yalnızca bu aygıtta” seçeneğini seç – o zaman verilerin bu tek aygıtta kalır. Bu durumda yedekler daha da önemlidir: bir yedekleme planı onları otomatik olarak kaydeder, örneğin Dosyalar uygulamasındaki bir klasöre ya da kendi sunucuna. iCloud olmadan da birden fazla aygıtı eşzamanlamak istersen orada LaCodea ID’yi seç; iCloud Anahtar Zinciri’nin bulunmadığı bir aygıt o zaman kurtarma anahtarını bir kez ister."
             ]
           },
           {
             "id": "switch-storage",
             "q": "Verilerimin nerede duracağını nasıl değiştiririm?",
             "a": [
-              "Ayarlar › Veriler ve eşzamanlama bölümünde istediğin yere, ardından “Şuna geç: iCloud”, “Şuna geç: LaCodea ID” ya da “Yalnızca bu aygıtta tut” seçeneğine dokun; LaCodea ID için bu sırada giriş yaparsın. iCloud’a ya da LaCodea ID’ye geçmeden önce SimpleTime bu cihazın bir güvenlik kopyasını alır; orada zaten veri varsa “Birleştir” ile “… verilerini kullan” arasında seçim yaparsın.",
-              "Geçiş yalnızca bu cihaz için geçerlidir ve çoğunlukla ancak SimpleTime’ı tamamen kapatıp yeniden açtığında devreye girer – sayfa bunu sana söyler. Diğer cihazların, oralarda da geçiş yapana kadar eskisi gibi eşzamanlanmaya devam eder. Ardından SimpleTime eski yerdeki verileri silmeyi önerir; bunu ancak diğer cihazların da geçiş yaptıktan sonra yap – yoksa onlar da bu verileri kaybeder."
+              "Ayarlar › Veriler ve eşzamanlama bölümünde istediğin yere, ardından “Şuna geç: iCloud”, “Şuna geç: LaCodea ID” ya da “Yalnızca bu aygıtta tut” seçeneğine dokun; LaCodea ID için bu sırada giriş yaparsın. iCloud’a ya da LaCodea ID’ye geçmeden önce SimpleTime bu aygıtın bir güvenlik kopyasını alır; orada zaten veri varsa “Birleştir” ile “… verilerini kullan” arasında seçim yaparsın.",
+              "Geçiş yalnızca bu aygıt için geçerlidir ve çoğunlukla ancak SimpleTime’ı tamamen kapatıp yeniden açtığında devreye girer – sayfa bunu sana söyler. Diğer aygıtların, oralarda da geçiş yapana kadar eskisi gibi eşzamanlanmaya devam eder. Ardından SimpleTime eski yerdeki verileri silmeyi önerir; bunu ancak diğer aygıtların da geçiş yaptıktan sonra yap – yoksa onlar da bu verileri kaybeder."
             ]
           },
           {
             "id": "recovery-key",
             "q": "Kurtarma anahtarı nedir?",
             "a": [
-              "Saklama yeri olarak LaCodea ID seçiliyse SimpleTime verilerini uçtan uca şifreler; anahtarı Apple cihazların genellikle iCloud Anahtar Zinciri üzerinden kendiliğinden alır. Anahtarı olmayan bir cihaz – örneğin başka bir Apple Hesabı kullanan – 24 harf ve rakamdan oluşan kurtarma anahtarına bir kez ihtiyaç duyar. Onu, Face ID ya da aygıt parolasından sonra Ayarlar › Veriler ve eşzamanlama › Kurtarma anahtarı bölümünde bulursun; kaydettiğini onaylayana kadar “Güvenlik” sayfası sana bunu hatırlatır. Parola yöneticinde ya da kâğıt üzerinde sakla – o ve cihazların olmadan verilerini kimse açamaz, biz bile."
+              "Saklama yeri olarak LaCodea ID seçiliyse SimpleTime verilerini uçtan uca şifreler; anahtarı Apple aygıtların genellikle iCloud Anahtar Zinciri üzerinden kendiliğinden alır. Anahtarı olmayan bir aygıt – örneğin başka bir Apple Hesabı kullanan – 24 harf ve rakamdan oluşan kurtarma anahtarına bir kez ihtiyaç duyar. Onu, Face ID ya da aygıt parolasından sonra Ayarlar › Veriler ve eşzamanlama › Kurtarma anahtarı bölümünde bulursun; kaydettiğini onaylayana kadar “Güvenlik” sayfası sana bunu hatırlatır. Parola yöneticinde ya da kâğıt üzerinde sakla – o ve aygıtların olmadan verilerini kimse açamaz, biz bile."
             ]
           },
           {
             "id": "recovery-key-lost",
             "q": "Kurtarma anahtarımı kaybettim – şimdi ne olacak?",
             "a": [
-              "Verilerini hâlâ okuyabilen bir cihazda SimpleTime onu Ayarlar › Veriler ve eşzamanlama › Kurtarma anahtarı bölümünde “Kurtarma anahtarını göster” ile yeniden gösterir – ya da orada yeni bir tane oluşturursun; o zaman eskisi artık geçerli olmaz. Cihazlarının hiçbiri verileri artık açamıyorsa onları kimse kurtaramaz – biz bile. Bu durumda anahtar istendiğinde “Kurtarma anahtarımı kaybettim” seçeneğine dokun ve bu cihazdaki verilerle yeniden başla; yalnızca sunucuda ya da diğer cihazlarında bulunanlar bu sırada kaybolur."
+              "Verilerini hâlâ okuyabilen bir aygıtta SimpleTime onu Ayarlar › Veriler ve eşzamanlama › Kurtarma anahtarı bölümünde “Kurtarma anahtarını göster” ile yeniden gösterir – ya da orada yeni bir tane oluşturursun; o zaman eskisi artık geçerli olmaz. Aygıtlarının hiçbiri verileri artık açamıyorsa onları kimse kurtaramaz – biz bile. Bu durumda anahtar istendiğinde “Kurtarma anahtarımı kaybettim” seçeneğine dokun ve bu aygıttaki verilerle yeniden başla; yalnızca sunucuda ya da diğer aygıtlarında bulunanlar bu sırada kaybolur."
             ]
           },
           {
             "id": "backups",
             "q": "Yedekleme nasıl çalışır?",
             "a": [
-              "Ayarlar › Yedekler bölümünde istediğin kadar yedekleme planı oluşturursun. Her planın bir yeri – iCloud Drive, Dropbox ya da Google Drive gibi Dosyalar uygulamasındaki bir klasör, WebDAV üzerinden kendi sunucun ya da bu cihaz –, saatlikten aylığa bir zamanlaması, bir saklama süresi ve istersen bir parolası vardır. Aynı sayfada istediğin an elle de yedek alabilirsin."
+              "Ayarlar › Yedekler bölümünde istediğin kadar yedekleme planı oluşturursun. Her planın bir yeri – iCloud Drive, Dropbox ya da Google Drive gibi Dosyalar uygulamasındaki bir klasör, WebDAV üzerinden kendi sunucun ya da bu aygıt –, saatlikten aylığa bir zamanlaması, bir saklama süresi ve istersen bir parolası vardır. Aynı sayfada istediğin an elle de yedek alabilirsin."
             ]
           },
           {
             "id": "backup-password",
             "q": "Yedeklerimi parolayla koruyabilir miyim?",
             "a": [
-              "Evet. Bir plan için parola belirlersen her yedek kaydedilmeden önce cihazında şifrelenir. Parolanı iyi sakla: o olmadan yedeği kimse geri yükleyemez – ne sen ne de biz. Başka bir yolu yoktur."
+              "Evet. Bir plan için parola belirlersen her yedek kaydedilmeden önce aygıtında şifrelenir. Parolanı iyi sakla: o olmadan yedeği kimse geri yükleyemez – ne sen ne de biz. Başka bir yolu yoktur."
             ]
           },
           {
             "id": "backup-files",
             "q": "Yedeklerimi nerede bulurum?",
             "a": [
-              "“Yalnızca bu aygıtta” planının yedeklerini Dosyalar uygulamasında “iPhone’umda” (ya da “iPad’imde”) › SimpleTime › Backups altında da bulursun, iCloud Drive planının yedeklerini ise iCloud Drive › SimpleTime › Backups altında. Dosyalar uygulamasındaki bir klasör ya da kendi sunucun için olan planlar onları senin seçtiğin yere koyar. Cihazdaki yedekler cihazla birlikte kaybolur – SimpleTime’ı sildiğinde de. Planlarına en iyisi bir parola ver: parola olmadan, bulunduğu yere erişimi olan herkes bir yedeği açabilir – cihazda ise uygulama kilidi açıkken bile cihazın kilidini açan herkes."
+              "“Yalnızca bu aygıtta” planının yedeklerini Dosyalar uygulamasında “iPhone’umda” (ya da “iPad’imde”) › SimpleTime › Backups altında da bulursun, iCloud Drive planının yedeklerini ise iCloud Drive › SimpleTime › Backups altında. Dosyalar uygulamasındaki bir klasör ya da kendi sunucun için olan planlar onları senin seçtiğin yere koyar. Aygıttaki yedekler aygıtla birlikte kaybolur – SimpleTime’ı sildiğinde de. Planlarına en iyisi bir parola ver: parola olmadan, bulunduğu yere erişimi olan herkes bir yedeği açabilir – aygıtta ise uygulama kilidi açıkken bile aygıtın kilidini açan herkes."
             ]
           },
           {
             "id": "restore",
             "q": "Bir yedeği nasıl geri yüklerim?",
             "a": [
-              "Ayarlar › Yedekler bölümünde bir yedeği geri yüklersin – planlarından birinden ya da bir dosyadan. Mevcut verilerin kalır, eksikler tamamlanır. SimpleTime 4.7 ve önceki sürümlerin yedeklerini Ayarlar › Verileri dışa/içe aktar › JSON'dan yedek içe aktar bölümünden içe aktarırsın. Yeni bir cihazda önce iCloud ya da LaCodea ID üzerinden eşzamanlamanın verilerini getirmesini bekle – yoksa görevler iki kez görünebilir."
+              "Ayarlar › Yedekler bölümünde bir yedeği geri yüklersin – planlarından birinden ya da bir dosyadan. Mevcut verilerin kalır, eksikler tamamlanır. SimpleTime 4.7 ve önceki sürümlerin yedeklerini Ayarlar › Verileri dışa/içe aktar › JSON'dan yedek içe aktar bölümünden içe aktarırsın. Yeni bir aygıtta önce iCloud ya da LaCodea ID üzerinden eşzamanlamanın verilerini getirmesini bekle – yoksa görevler iki kez görünebilir."
             ]
           },
           {
@@ -703,7 +703,7 @@
             "id": "new-device",
             "q": "Yeni bir iPhone'a nasıl geçerim?",
             "a": [
-              "Aynı Apple Hesabı ile oturum aç ve SimpleTime’ı yükle – iCloud kullanıyorsan (Ayarlar › Veriler ve eşzamanlama) kayıtların kendiliğinden geri gelir. LaCodea ID kullanıyorsan yeni cihazda onunla giriş yap ve Veriler ve eşzamanlama bölümünde onu seç; cihaz anahtarı iCloud Anahtar Zinciri’n üzerinden kendiliğinden almazsa uygulama kurtarma anahtarını bir kez ister. Aksi hâlde eski cihazda bir yedek al ve yenisinde geri yükle. Yerler ve ayarlar her cihaza aittir – ne eşzamanlanır ne de yedeklenir."
+              "Aynı Apple Hesabı ile oturum aç ve SimpleTime’ı yükle – iCloud kullanıyorsan (Ayarlar › Veriler ve eşzamanlama) kayıtların kendiliğinden geri gelir. LaCodea ID kullanıyorsan yeni aygıtta onunla giriş yap ve Veriler ve eşzamanlama bölümünde onu seç; aygıt anahtarı iCloud Anahtar Zinciri’n üzerinden kendiliğinden almazsa uygulama kurtarma anahtarını bir kez ister. Aksi hâlde eski aygıtta bir yedek al ve yenisinde geri yükle. Yerler ve ayarlar her aygıta aittir – ne eşzamanlanır ne de yedeklenir."
             ]
           }
         ]
@@ -723,14 +723,14 @@
             "id": "lacodea-id-privacy",
             "q": "LaCodea ID üzerinden eşzamanlarken kayıtlarımı kim okuyabilir?",
             "a": [
-              "Yalnızca senin cihazların. SimpleTime görevleri, süreleri ve notlarıyla kayıtları, sabit saatleri, hedefleri ve anımsatıcıları, SimpleTime’ın kendi sunucusuna gitmeden önce cihazında şifreler (256 bit AES-GCM) – anahtar yalnızca senin cihazlarında bulunur, bizde değil. Sunucu yalnızca hangi türden kaç veri kaydı olduğunu, bunların yaklaşık boyutunu, ne zaman yazıldıklarını ve silinip silinmediklerini görür; sunucu Frankfurt am Main’deki bir veri merkezindedir. Ayrıntılar [gizlilik politikamızda](@privacy)."
+              "Yalnızca senin aygıtların. SimpleTime görevleri, süreleri ve notlarıyla kayıtları, sabit saatleri, hedefleri ve anımsatıcıları, SimpleTime’ın kendi sunucusuna gitmeden önce aygıtında şifreler (256 bit AES-GCM) – anahtar yalnızca senin aygıtlarında bulunur, bizde değil. Sunucu yalnızca hangi türden kaç veri kaydı olduğunu, bunların yaklaşık boyutunu, ne zaman yazıldıklarını ve silinip silinmediklerini görür; sunucu Frankfurt am Main’deki bir veri merkezindedir. Ayrıntılar [gizlilik politikamızda](@privacy)."
             ]
           },
           {
             "id": "tracking-me",
             "q": "SimpleTime beni takip ediyor mu?",
             "a": [
-              "Hayır. SimpleTime reklam göstermez, veri satmaz, kullanıcı profili oluşturmaz ve seni başka uygulamalarda ve web sitelerinde izlemez. Hataları hızla bulabilmemiz için uygulama, kendi sunucumuza anonim çökme raporları ve kullanım istatistikleri gönderir – cihaz kimliği olmadan ve asla görevlerin, sürelerin ya da notlarınla birlikte değil. Bunu Ayarlar › Gizlilik › Genel bakış ve izinler bölümünden kapatabilirsin. Ayrıntılar [gizlilik politikamızda](@privacy)."
+              "Hayır. SimpleTime reklam göstermez, veri satmaz, kullanıcı profili oluşturmaz ve seni başka uygulamalarda ve web sitelerinde izlemez. Hataları hızla bulabilmemiz için uygulama, kendi sunucumuza anonim çökme raporları ve kullanım istatistikleri gönderir – aygıt kimliği olmadan ve asla görevlerin, sürelerin ya da notlarınla birlikte değil. Bunu Ayarlar › Gizlilik › Genel bakış ve izinler bölümünden kapatabilirsin. Ayrıntılar [gizlilik politikamızda](@privacy)."
             ]
           },
           {
@@ -744,14 +744,14 @@
             "id": "location",
             "q": "SimpleTime konumumu neden istiyor?",
             "a": [
-              "Yalnızca SimpleTime Pro'nun parçası olan yerler için: bir yere vardığında bir görevin başlayabilmesi için. iOS belirlediğin alanları izler ve vardığında ya da ayrıldığında uygulamaya haber verir. Yerlerin cihazında kalır ve SimpleTime nerelerde bulunduğunun kaydını tutmaz. Yerler olmadan SimpleTime'ın konumuna ihtiyacı yoktur."
+              "Yalnızca SimpleTime Pro'nun parçası olan yerler için: bir yere vardığında bir görevin başlayabilmesi için. iOS belirlediğin alanları izler ve vardığında ya da ayrıldığında uygulamaya haber verir. Yerlerin aygıtında kalır ve SimpleTime nerelerde bulunduğunun kaydını tutmaz. Yerler olmadan SimpleTime'ın konumuna ihtiyacı yoktur."
             ]
           },
           {
             "id": "app-lock",
             "q": "Uygulama kilidi nasıl çalışır?",
             "a": [
-              "Ayarlar › Uygulama kilidi bölümünde SimpleTime'ın Face ID ya da Touch ID ve aygıt parolanla mı yoksa rakamlardan ya da bir paroladan oluşan kendi kodunla mı açılacağını seçersin. Uygulama değiştiricide SimpleTime'ın üzeri örtülü kalır; görev adları da artık ne iPhone aramasında ne de uygulama simgesinde görünür. Bildirimlerin, widget'ların ve Apple Watch'un ne göstereceğini “Uygulama dışında” bölümünde belirlersin. Kendi kodunu unutma ihtimaline karşı önceden “Unutulan kodu aygıt parolasıyla sıfırla” seçeneğini açabilir ya da bir acil durum parolası belirleyebilirsin. İkisi de yoksa uygulamaya geri dönmenin tek yolu onu silip yeniden yüklemektir – ve yalnızca bu cihazda bulunan her şey, yedeğin yoksa kaybolur."
+              "Ayarlar › Uygulama kilidi bölümünde SimpleTime'ın Face ID ya da Touch ID ve aygıt parolanla mı yoksa rakamlardan ya da bir paroladan oluşan kendi kodunla mı açılacağını seçersin. Uygulama değiştiricide SimpleTime'ın üzeri örtülü kalır; görev adları da artık ne iPhone aramasında ne de uygulama simgesinde görünür. Bildirimlerin, widget'ların ve Apple Watch'un ne göstereceğini “Uygulama dışında” bölümünde belirlersin. Kendi kodunu unutma ihtimaline karşı önceden “Unutulan kodu aygıt parolasıyla sıfırla” seçeneğini açabilir ya da bir acil durum parolası belirleyebilirsin. İkisi de yoksa uygulamaya geri dönmenin tek yolu onu silip yeniden yüklemektir – ve yalnızca bu aygıtta bulunan her şey, yedeğin yoksa kaybolur."
             ]
           },
           {
@@ -766,14 +766,14 @@
             "q": "Tüm verilerimi nasıl silerim?",
             "a": [
               "Ayarlarda Gizlilik › Tüm verileri sil bölümünden her şeyi tek seferde kaldırırsın – kayıtları ve görevleri, hedefleri, yerleri, çöp kutusunu, anımsatıcıları, planlarının yedeklerini ve iCloud Drive’daki eski yedekleri, dışa aktarmaları, uygulama kilidinin koduyla birlikte ayarları ve SimpleTime’ın takvimine eklediği etkinlikleri.",
-              "Silme işlemi bu cihazda, iCloud’da ve LaCodea ID üzerinden eşzamanlıyorsan sunucuda yapılır; iCloud üzerinden silme, diğer cihazların çevrimiçi olur olmaz onlara da ulaşır. LaCodea ID üzerinden eşzamanlamada diğer cihazların verilerini korur ve sen oralarda eşzamanlamayı yeniden kurana kadar eşzamanlanmaz – orada da aynı şekilde silersin – ve LaCodea ID hesabın da yerinde kalır. Bu işlem geri alınamaz."
+              "Silme işlemi bu aygıtta, iCloud’da ve LaCodea ID üzerinden eşzamanlıyorsan sunucuda yapılır; iCloud üzerinden silme, diğer aygıtların çevrimiçi olur olmaz onlara da ulaşır. LaCodea ID üzerinden eşzamanlamada diğer aygıtların verilerini korur ve sen oralarda eşzamanlamayı yeniden kurana kadar eşzamanlanmaz – orada da aynı şekilde silersin – ve LaCodea ID hesabın da yerinde kalır. Bu işlem geri alınamaz."
             ]
           },
           {
             "id": "delete-app",
             "q": "SimpleTime’ı silersem ne olur?",
             "a": [
-              "O zaman yalnızca bu cihazda bulunan her şey gider: “Yalnızca bu aygıtta” seçtiysen kayıtların, “Yalnızca bu aygıtta” planının yedekleri, yerlerin ve uygulama kilidiyle birlikte ayarların. iCloud’da ya da LaCodea ID’de bulunanlar orada kalır ve Veriler ve eşzamanlama bölümünde yine aynı yeri kullandığında, yeniden yüklemeden sonra geri gelir.",
+              "O zaman yalnızca bu aygıtta bulunan her şey gider: “Yalnızca bu aygıtta” seçtiysen kayıtların, “Yalnızca bu aygıtta” planının yedekleri, yerlerin ve uygulama kilidiyle birlikte ayarların. iCloud’da ya da LaCodea ID’de bulunanlar orada kalır ve Veriler ve eşzamanlama bölümünde yine aynı yeri kullandığında, yeniden yüklemeden sonra geri gelir.",
               "iCloud Drive’daki, Dosyalar uygulamasındaki bir klasördeki ya da sunucundaki yedekler, takvimindeki etkinlikler gibi yerinde kalır; şifreli bir yedek için daha sonra onun parolasına ihtiyacın olur. Bir abonelik, sen iptal edene kadar devam eder ve LaCodea ID’n de yerinde kalır. Önce her şeyi kaldırmak istersen Ayarlar › Gizlilik › Tüm verileri sil bölümünü kullan."
             ]
           },
@@ -781,7 +781,7 @@
             "id": "lacodea-id-delete",
             "q": "Nasıl çıkış yaparım ya da LaCodea ID’mi nasıl silerim?",
             "a": [
-              "Ayarların en üstünde LaCodea ID’ne dokun: “Çıkış Yap” bu cihazdaki tüm LaCodea uygulamalarından çıkış yapmanı sağlar – verilerin burada kalır ve yeniden giriş yaptığın anda tekrar eşzamanlanır. “SimpleTime bağlantısını kes” yalnızca SimpleTime’ı hesabından ayırır, “LaCodea ID’yi sil” ise hesabı tüm LaCodea uygulamaları için siler – bunu account.lacodea.com adresinde de yapabilirsin. Bağlantıyı kestiğinde de sildiğinde de SimpleTime’ın sunucusu eşzamanlanmış verilerini oradan siler; cihazlarında ya da iCloud’da bulunanlar kalır. Apple üzerinden alınan bir abonelik, cihazının ayarlarından iptal edene kadar devam eder."
+              "Ayarların en üstünde LaCodea ID’ne dokun: “Çıkış Yap” bu aygıttaki tüm LaCodea uygulamalarından çıkış yapmanı sağlar – verilerin burada kalır ve yeniden giriş yaptığın anda tekrar eşzamanlanır. “SimpleTime bağlantısını kes” yalnızca SimpleTime’ı hesabından ayırır, “LaCodea ID’yi sil” ise hesabı tüm LaCodea uygulamaları için siler – bunu account.lacodea.com adresinde de yapabilirsin. Bağlantıyı kestiğinde de sildiğinde de SimpleTime’ın sunucusu eşzamanlanmış verilerini oradan siler; aygıtlarında ya da iCloud’da bulunanlar kalır. Apple üzerinden alınan bir abonelik, aygıtının ayarlarından iptal edene kadar devam eder."
             ]
           }
         ]
@@ -820,17 +820,17 @@
           },
           {
             "id": "restore-purchase",
-            "q": "Pro’yu satın aldım – diğer cihazlarımda da nasıl kullanırım?",
+            "q": "Pro’yu satın aldım – diğer aygıtlarımda da nasıl kullanırım?",
             "a": [
-              "Pro, Apple Hesabına bağlıdır: aynı hesabı kullanan diğer cihazlarında genellikle kendiliğinden açılır. Açılmazsa oradaki Ayarlar › SimpleTime Pro bölümünde “Geri yükle” düğmesine dokun.",
-              "Farklı bir Apple Hesabı kullanan bir cihazda Pro’yu LaCodea ID üzerinden alırsın: her iki cihazda da aynı LaCodea ID ile giriş yap. Pro’yu giriş yapmadan önce satın aldıysan satın alma için kullandığın Apple Hesabının bulunduğu bir cihazda da LaCodea ID ile giriş yap – SimpleTime satın alımı oradan hesabına bildirir. Ardından Pro sayfasında “LaCodea ID hesabın üzerinden” yazar; abonelikte ise nerede abone olduğun da görünür – aboneliği yalnızca orada değiştirebilirsin."
+              "Pro, Apple Hesabına bağlıdır: aynı hesabı kullanan diğer aygıtlarında genellikle kendiliğinden açılır. Açılmazsa oradaki Ayarlar › SimpleTime Pro bölümünde “Geri yükle” düğmesine dokun.",
+              "Farklı bir Apple Hesabı kullanan bir aygıtta Pro’yu LaCodea ID üzerinden alırsın: her iki aygıtta da aynı LaCodea ID ile giriş yap. Pro’yu giriş yapmadan önce satın aldıysan satın alma için kullandığın Apple Hesabının bulunduğu bir aygıtta da LaCodea ID ile giriş yap – SimpleTime satın alımı oradan hesabına bildirir. Ardından Pro sayfasında “LaCodea ID hesabın üzerinden” yazar; abonelikte ise nerede abone olduğun da görünür – aboneliği yalnızca orada değiştirebilirsin."
             ]
           },
           {
             "id": "cancel",
             "q": "Aboneliğimi nasıl iptal ederim?",
             "a": [
-              "App Store ayarlarında – iPhone'da Ayarlar › adın › Abonelikler bölümünde – ya da uygulamada, Pro sayfasındaki Aboneliği yönet düğmesiyle. Bu yalnızca aboneliği başlattığın Apple Hesabının kullanıldığı bir cihazda mümkündür; Pro'ya LaCodea ID'n üzerinden sahipsen Pro sayfası bu cihazları gösterir. Pro, ödemesini yaptığın dönemin sonuna kadar etkin kalır; LaCodea ID'ni silmek de bir aboneliği sona erdirmez."
+              "App Store ayarlarında – iPhone'da Ayarlar › adın › Abonelikler bölümünde – ya da uygulamada, Pro sayfasındaki Aboneliği yönet düğmesiyle. Bu yalnızca aboneliği başlattığın Apple Hesabının kullanıldığı bir aygıtta mümkündür; Pro'ya LaCodea ID'n üzerinden sahipsen Pro sayfası bu aygıtları gösterir. Pro, ödemesini yaptığın dönemin sonuna kadar etkin kalır; LaCodea ID'ni silmek de bir aboneliği sona erdirmez."
             ]
           },
           {
@@ -933,7 +933,7 @@
             "id": "feedback",
             "q": "Bir hata buldum ya da bir fikrim var – nereye göndereyim?",
             "a": [
-              "Bize [contact@simple-time.app](mailto:contact@simple-time.app) adresinden yaz – uygulamadan Ayarlar › Geri bildirim yoluyla da yazabilirsin. Bir hata için lütfen cihaz modelini, iOS, iPadOS ya da macOS sürümünü ve SimpleTime sürümünü belirt – onu Ayarlar › SimpleTime Hakkında bölümünde bulursun – ve o sırada ne yaptığını kısaca anlat. Her mesaj okunur."
+              "Bize [contact@simple-time.app](mailto:contact@simple-time.app) adresinden yaz – uygulamadan Ayarlar › Geri bildirim yoluyla da yazabilirsin. Bir hata için lütfen aygıt modelini, iOS, iPadOS ya da macOS sürümünü ve SimpleTime sürümünü belirt – onu Ayarlar › SimpleTime Hakkında bölümünde bulursun – ve o sırada ne yaptığını kısaca anlat. Her mesaj okunur."
             ]
           },
           {

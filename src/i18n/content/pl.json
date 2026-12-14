@@ -7,7 +7,7 @@
         "id": "tracking",
         "title": "Rejestracja czasu",
         "points": [
-          "Jedno dotknięcie startuje i zatrzymuje – w aplikacji, z ekranu początkowego, z Centrum sterowania, z wyszukiwarki iPhone’a albo przez Siri",
+          "Jedno dotknięcie startuje i zatrzymuje – w aplikacji, z ekranu głównego, z Centrum sterowania, z wyszukiwarki iPhone’a albo przez Siri",
           "Stałe terminy: lekcje albo zmiany dodajesz raz – SimpleTime sam wpisuje je co tydzień",
           "Zadania z podzadaniami, zagnieżdżone tak głęboko, jak twoja praca",
           "Zapomniałeś włączyć? Dodaj czas później i zmieniaj go, kiedy chcesz",
@@ -47,7 +47,7 @@
         "id": "widgets",
         "title": "Widżety i Siri",
         "points": [
-          "Dzisiaj, trwające zadanie i tydzień na ekranie początkowym",
+          "Dzisiaj, trwające zadanie i tydzień na ekranie głównym",
           "Licznik czasu na ekranie blokady i w polu Dynamic Island",
           "Przełącznik w Centrum sterowania, który startuje i zatrzymuje zapis",
           "Siri i Skróty: zaczynaj, zatrzymuj albo pytaj, co teraz trwa"
@@ -259,7 +259,7 @@
       {
         "id": "widget",
         "title": "Widżet szybkiego startu",
-        "body": "To ty decydujesz, które zadania się na nim znajdą. Jedno dotknięcie na ekranie początkowym je uruchamia."
+        "body": "To ty decydujesz, które zadania się na nim znajdą. Jedno dotknięcie na ekranie głównym je uruchamia."
       },
       {
         "id": "style",
@@ -552,7 +552,7 @@
             "id": "widgets",
             "q": "Jakie są widżety?",
             "a": [
-              "Na ekran początkowy: „Dzisiaj”, „Trwające zadanie” i „Tydzień” – „Dzisiaj” i „Trwające zadanie” z przyciskami do startu i zatrzymania. Na ekran blokady: co trwa i jak długo. Do tego przełącznik „Zapis czasu” do Centrum sterowania. Gdy trwa jakieś zadanie, Wydarzenie na żywo pokazuje je na ekranie blokady i w polu Dynamic Island, z przyciskiem do zatrzymania. Z SimpleTime Pro dostajesz też widżet szybkiego startu, który wypełniasz własnymi zadaniami."
+              "Na ekran główny: „Dzisiaj”, „Trwające zadanie” i „Tydzień” – „Dzisiaj” i „Trwające zadanie” z przyciskami do startu i zatrzymania. Na ekran blokady: co trwa i jak długo. Do tego przełącznik „Zapis czasu” do Centrum sterowania. Gdy trwa jakieś zadanie, Wydarzenie na żywo pokazuje je na ekranie blokady i w polu Dynamic Island, z przyciskiem do zatrzymania. Z SimpleTime Pro dostajesz też widżet szybkiego startu, który wypełniasz własnymi zadaniami."
             ]
           },
           {

@@ -954,9 +954,9 @@
     "summaryTitle": "Kısaca",
     "summary": [
       "Zamanın sana ait. SimpleTime hesap gerektirmez, reklam göstermez ve verilerini satmaz.",
-      "Kayıtların cihazlarında ve istersen kendi özel iCloud’unda, uçtan uca şifrelenmiş olarak LaCodea ID’de ya da takviminde etkinlik olarak durur – biz onları okuyamayız.",
-      "İstersen LaCodea’nın tüm uygulamaları için hesabımız olan LaCodea ID ile giriş yapabilirsin. O zaman hesabını ve SimpleTime Pro satın almalarını saklarız. Kayıtlarını ise yalnızca LaCodea ID’yi saklama yeri olarak seçersen saklarız – ve o zaman da yalnızca cihazlarının açabileceği şekilde şifrelenmiş olarak.",
-      "Hataları hızla bulabilmemiz için uygulama anonim çökme raporları ve kullanım istatistikleri gönderir – cihaz kimliği olmadan, asla kayıtlarınla birlikte değil ve istediğin an kapatılabilir.",
+      "Kayıtların aygıtlarında ve istersen kendi özel iCloud’unda, uçtan uca şifrelenmiş olarak LaCodea ID’de ya da takviminde etkinlik olarak durur – biz onları okuyamayız.",
+      "İstersen LaCodea’nın tüm uygulamaları için hesabımız olan LaCodea ID ile giriş yapabilirsin. O zaman hesabını ve SimpleTime Pro satın almalarını saklarız. Kayıtlarını ise yalnızca LaCodea ID’yi saklama yeri olarak seçersen saklarız – ve o zaman da yalnızca aygıtlarının açabileceği şekilde şifrelenmiş olarak.",
+      "Hataları hızla bulabilmemiz için uygulama anonim çökme raporları ve kullanım istatistikleri gönderir – aygıt kimliği olmadan, asla kayıtlarınla birlikte değil ve istediğin an kapatılabilir.",
       "Bu web sitesi kendine ait çerez yerleştirmez ve üçüncü taraflardan hiçbir şey yüklemez. Kaç kişinin ziyaret ettiğini kendi analiz hizmetimiz Atriya ile anonim olarak sayarız."
     ],
     "sections": [
@@ -972,21 +972,21 @@
         "id": "app",
         "title": "SimpleTime uygulaması",
         "paragraphs": [
-          "SimpleTime, verilerine ihtiyacımız olmayacak şekilde tasarlandı. Girdiğin her şey – görevler, süreleri ve notlarıyla kayıtlar, sabit saatler, hedefler, anımsatıcılar ve ayarlar – cihazında saklanır. Uygulamada reklam ve üçüncü taraf SDK’ları yoktur. Kayıtlarını bize ait bir sunucuya yalnızca LaCodea ID’yi saklama yeri olarak seçersen gönderir – ve o zaman uçtan uca şifrelenmiş olarak; onları hiçbir zaman okuyamayız. Uygulamanın çökmeler ve kullanım hakkında anonim olarak neler bildirdiği “Çökme raporları ve kullanım istatistikleri” bölümünde anlatılır. İsteğe bağlı olarak giriş yaptığında nelerin eklendiği ise “LaCodea ID”, “LaCodea ID üzerinden eşzamanlama” ve “Satın almalar” bölümlerinde anlatılır."
+          "SimpleTime, verilerine ihtiyacımız olmayacak şekilde tasarlandı. Girdiğin her şey – görevler, süreleri ve notlarıyla kayıtlar, sabit saatler, hedefler, anımsatıcılar ve ayarlar – aygıtında saklanır. Uygulamada reklam ve üçüncü taraf SDK’ları yoktur. Kayıtlarını bize ait bir sunucuya yalnızca LaCodea ID’yi saklama yeri olarak seçersen gönderir – ve o zaman uçtan uca şifrelenmiş olarak; onları hiçbir zaman okuyamayız. Uygulamanın çökmeler ve kullanım hakkında anonim olarak neler bildirdiği “Çökme raporları ve kullanım istatistikleri” bölümünde anlatılır. İsteğe bağlı olarak giriş yaptığında nelerin eklendiği ise “LaCodea ID”, “LaCodea ID üzerinden eşzamanlama” ve “Satın almalar” bölümlerinde anlatılır."
         ],
         "subsections": [
           {
             "title": "Verilerin nerede durduğu ve iCloud eşzamanlaması",
             "paragraphs": [
-              "Ayarlar › Veriler ve eşzamanlama bölümünde verilerinin nerede duracağını seçersin: yalnızca bu cihazda, iCloud’unda ya da LaCodea ID’de (bkz. “LaCodea ID üzerinden eşzamanlama”). iCloud kullanıyorsan ve başka bir seçim yapmadıysan SimpleTime, önceki sürümlerde olduğu gibi iCloud’u kullanır. Bir değişiklik, uygulamanın bir sonraki açılışından itibaren geçerli olur.",
-              "iCloud ile SimpleTime verilerini Apple’ın CloudKit’i aracılığıyla cihazların arasında eşzamanlar – iCloud hesabının özel veritabanında. Apple verileri şifreli olarak aktarır ve saklar; Apple’ın gizlilik politikası geçerlidir. Bu verileri ne görebilir ne de onlara erişebiliriz. “Yalnızca bu aygıtta” seçeneğine geçersen verilerin, sen oradan silene kadar iCloud’da kalır – SimpleTime geçişten sonra bunu sana önerir."
+              "Ayarlar › Veriler ve eşzamanlama bölümünde verilerinin nerede duracağını seçersin: yalnızca bu aygıtta, iCloud’unda ya da LaCodea ID’de (bkz. “LaCodea ID üzerinden eşzamanlama”). iCloud kullanıyorsan ve başka bir seçim yapmadıysan SimpleTime, önceki sürümlerde olduğu gibi iCloud’u kullanır. Bir değişiklik, uygulamanın bir sonraki açılışından itibaren geçerli olur.",
+              "iCloud ile SimpleTime verilerini Apple’ın CloudKit’i aracılığıyla aygıtların arasında eşzamanlar – iCloud hesabının özel veritabanında. Apple verileri şifreli olarak aktarır ve saklar; Apple’ın gizlilik politikası geçerlidir. Bu verileri ne görebilir ne de onlara erişebiliriz. “Yalnızca bu aygıtta” seçeneğine geçersen verilerin, sen oradan silene kadar iCloud’da kalır – SimpleTime geçişten sonra bunu sana önerir."
             ]
           },
           {
             "title": "LaCodea ID üzerinden eşzamanlama",
             "paragraphs": [
-              "Veriler ve eşzamanlama bölümünde LaCodea ID’yi seçersen SimpleTime verilerini SimpleTime’ın kendi sunucusu üzerinden cihazların arasında eşzamanlar. Bunun için LaCodea ID ile giriş yapmış olman gerekir.",
-              "SimpleTime’ın oraya gönderdiği her şey – görevler, süreleri ve notlarıyla kayıtlar, sabit saatler, hedefler ve anımsatıcılar – önceden cihazında şifrelenir (256 bit AES-GCM). Bunun anahtarı yalnızca cihazlarında bulunur: iCloud Anahtar Zinciri’nde ve kurtarma anahtarınla kilitlenmiş olarak sunucuda durur. Kurtarma anahtarını, güvenli bir yerde saklaman için uygulama sana gösterir; o olmadan anahtarı kimse açamaz – biz bile. Kurtarma anahtarını ve tüm cihazlarına erişimini kaybedersen sunucudaki veriler artık okunamaz.",
+              "Veriler ve eşzamanlama bölümünde LaCodea ID’yi seçersen SimpleTime verilerini SimpleTime’ın kendi sunucusu üzerinden aygıtların arasında eşzamanlar. Bunun için LaCodea ID ile giriş yapmış olman gerekir.",
+              "SimpleTime’ın oraya gönderdiği her şey – görevler, süreleri ve notlarıyla kayıtlar, sabit saatler, hedefler ve anımsatıcılar – önceden aygıtında şifrelenir (256 bit AES-GCM). Bunun anahtarı yalnızca aygıtlarında bulunur: iCloud Anahtar Zinciri’nde ve kurtarma anahtarınla kilitlenmiş olarak sunucuda durur. Kurtarma anahtarını, güvenli bir yerde saklaman için uygulama sana gösterir; o olmadan anahtarı kimse açamaz – biz bile. Kurtarma anahtarını ve tüm aygıtlarına erişimini kaybedersen sunucudaki veriler artık okunamaz.",
               "Sunucu verilerini açamaz. Yalnızca hangi hesaba kaç veri kaydı ait olduğunu ve her biri için türünü (görev, kayıt, hedef ya da anımsatıcı), yaklaşık boyutunu, silinip silinmediğini ve ne zaman yazıldığını görür. Sunucu, Supabase Pte. Ltd. (65 Chulia Street #38-02/03, OCBC Centre, Singapore 049513) bünyesinde, Frankfurt am Main’deki bir veri merkezinde bulunur; Supabase verileri bizim adımıza işler ve Singapur’dan ya da ABD’den erişim için AB standart sözleşme maddeleri geçerlidir (GDPR m. 46/2-c). Hukuki dayanak, saklama yerini seçerek kullandığın eşzamanlamaya ilişkin sözleşmenin ifasıdır (GDPR m. 6/1-b).",
               "Saklama yerini değiştirirsen SimpleTime sana verilerini sunucudan silmeyi önerir. Uygulamada “Tüm verileri sil”i kullandığında, SimpleTime’ın LaCodea ID’nle bağlantısını kestiğinde ve LaCodea ID’yi sildiğinde de veriler orada silinir."
             ]
@@ -994,14 +994,14 @@
           {
             "title": "Yedekler",
             "paragraphs": [
-              "Ayarlar › Yedekler bölümünde yedekleme planları oluşturursun. Her plan görevlerini, notlarıyla birlikte kayıtlarını, hedeflerini ve anımsatıcılarını seçtiğin yere otomatik olarak kaydeder: iCloud Drive’ına, Dosyalar uygulamasındaki bir klasöre – örneğin Dropbox’a, Google Drive’a ya da bir USB belleğe –, WebDAV üzerinden kendi sunucuna ya da yalnızca bu cihaza. iCloud Drive, Dropbox, Google Drive ve diğer hizmetler için onların gizlilik politikası geçerlidir; yedeklerin asla bize ulaşmaz. Bir WebDAV sunucusunun giriş bilgileri cihazındaki anahtar zincirinde saklanır. “Yalnızca bu aygıtta” yedekleri uygulamanın klasöründe durur; bu klasörü Dosyalar uygulamasında da görürsün.",
-              "Bir plan için parola belirlersen her yedek kaydedilmeden önce cihazında şifrelenir (256 bit AES-GCM, anahtar PBKDF2 ile türetilir); parola olmadan onu kimse açamaz – biz bile. Parola olmadan, yedeğin bulunduğu yere erişimi olan herkes onu okuyabilir – “Yalnızca bu aygıtta” seçeneğinde, uygulama kilidi etkin olsa bile cihazının kilidini açan herkes. Bir planın yedeklerini ne kadar süre tutacağına sen karar verirsin. Elle aldığın bir yedek, paylaşma menüsünde seçtiğin yere gider. SimpleTime 4.7 ve önceki sürümlerin yedekleri iCloud Drive’ında, “SimpleTime/Backups” klasöründe kalır."
+              "Ayarlar › Yedekler bölümünde yedekleme planları oluşturursun. Her plan görevlerini, notlarıyla birlikte kayıtlarını, hedeflerini ve anımsatıcılarını seçtiğin yere otomatik olarak kaydeder: iCloud Drive’ına, Dosyalar uygulamasındaki bir klasöre – örneğin Dropbox’a, Google Drive’a ya da bir USB belleğe –, WebDAV üzerinden kendi sunucuna ya da yalnızca bu aygıta. iCloud Drive, Dropbox, Google Drive ve diğer hizmetler için onların gizlilik politikası geçerlidir; yedeklerin asla bize ulaşmaz. Bir WebDAV sunucusunun giriş bilgileri aygıtındaki anahtar zincirinde saklanır. “Yalnızca bu aygıtta” yedekleri uygulamanın klasöründe durur; bu klasörü Dosyalar uygulamasında da görürsün.",
+              "Bir plan için parola belirlersen her yedek kaydedilmeden önce aygıtında şifrelenir (256 bit AES-GCM, anahtar PBKDF2 ile türetilir); parola olmadan onu kimse açamaz – biz bile. Parola olmadan, yedeğin bulunduğu yere erişimi olan herkes onu okuyabilir – “Yalnızca bu aygıtta” seçeneğinde, uygulama kilidi etkin olsa bile aygıtının kilidini açan herkes. Bir planın yedeklerini ne kadar süre tutacağına sen karar verirsin. Elle aldığın bir yedek, paylaşma menüsünde seçtiğin yere gider. SimpleTime 4.7 ve önceki sürümlerin yedekleri iCloud Drive’ında, “SimpleTime/Backups” klasöründe kalır."
             ]
           },
           {
             "title": "Konum (yerler)",
             "paragraphs": [
-              "SimpleTime yalnızca yerler ayarladığında konumuna erişim ister; yerler bir SimpleTime Pro özelliğidir. iOS o zaman belirlediğin alanları izler ve vardığında ya da ayrıldığında uygulamaya haber verir; SimpleTime bunu yalnızca ilgili görevi başlatmak ya da durdurmak için kullanır. Yerlerin yalnızca bu cihazda saklanır ve eşzamanlanmaz. SimpleTime nerelerde bulunduğunun kaydını tutmaz ve konumunu başkalarına aktarmaz.",
+              "SimpleTime yalnızca yerler ayarladığında konumuna erişim ister; yerler bir SimpleTime Pro özelliğidir. iOS o zaman belirlediğin alanları izler ve vardığında ya da ayrıldığında uygulamaya haber verir; SimpleTime bunu yalnızca ilgili görevi başlatmak ya da durdurmak için kullanır. Yerlerin yalnızca bu aygıtta saklanır ve eşzamanlanmaz. SimpleTime nerelerde bulunduğunun kaydını tutmaz ve konumunu başkalarına aktarmaz.",
               "Yer düzenleme ekranında bir adres aradığında ya da haritayı kullandığında arama ve harita Apple Haritalar tarafından sağlanır; Apple'ın gizlilik politikası geçerlidir. Konumuna erişim iznini iOS ayarlarından istediğin zaman geri alabilirsin."
             ]
           },
@@ -1017,7 +1017,7 @@
           {
             "title": "Bildirimler",
             "paragraphs": [
-              "Hatırlatıcılar ve Yerler bildirimleri cihazında oluşturulur ve orada yerel bildirimler olarak iletilir. Eşzamanlamanın güncel kalması için iCloud, Apple'ın anlık bildirim hizmeti üzerinden uygulamayı arka planda uyandırabilir; bu mesajlarda senin içeriklerinden hiçbiri bulunmaz."
+              "Hatırlatıcılar ve Yerler bildirimleri aygıtında oluşturulur ve orada yerel bildirimler olarak iletilir. Eşzamanlamanın güncel kalması için iCloud, Apple'ın anlık bildirim hizmeti üzerinden uygulamayı arka planda uyandırabilir; bu mesajlarda senin içeriklerinden hiçbiri bulunmaz."
             ]
           },
           {
@@ -1029,23 +1029,23 @@
           {
             "title": "Uygulama kilidi, Face ID ve Touch ID",
             "paragraphs": [
-              "Uygulama kilidini kullanırsan Face ID’yi, Touch ID’yi ya da cihaz kodunu iOS denetler; SimpleTime yalnızca denetimin başarılı olup olmadığını öğrenir. Kendi kodun ve yedeklerinin erişim bilgileri cihazındaki anahtar zincirinde saklanır."
+              "Uygulama kilidini kullanırsan Face ID’yi, Touch ID’yi ya da aygıt kodunu iOS denetler; SimpleTime yalnızca denetimin başarılı olup olmadığını öğrenir. Kendi kodun ve yedeklerinin erişim bilgileri aygıtındaki anahtar zincirinde saklanır."
             ]
           },
           {
             "title": "Siri, Kestirmeler, arama ve widget'lar",
             "paragraphs": [
-              "Siri'yi kullanırsan isteğini Apple işler; SimpleTime yalnızca tanınan eylemi alır. Görevleri iPhone aramasından başlatabilmen için görev adları cihazındaki arama dizinine eklenir – ancak uygulama kilidi açıkken eklenmez. Widget'lar, Canlı Etkinlik ve Apple Watch uygulaması verilerini cihazlarındaki uygulamadan alır; saat bunları doğrudan iPhone'undan alır."
+              "Siri'yi kullanırsan isteğini Apple işler; SimpleTime yalnızca tanınan eylemi alır. Görevleri iPhone aramasından başlatabilmen için görev adları aygıtındaki arama dizinine eklenir – ancak uygulama kilidi açıkken eklenmez. Widget'lar, Canlı Etkinlik ve Apple Watch uygulaması verilerini aygıtlarındaki uygulamadan alır; saat bunları doğrudan iPhone'undan alır."
             ]
           },
           {
             "title": "Çökme raporları ve kullanım istatistikleri",
             "paragraphs": [
-              "Hataları hızla bulmak ve SimpleTime’ı iyileştirmek için uygulama, kendi analiz hizmetimiz Atriya’ya anonim çökme raporları ve kullanım istatistikleri gönderir. Gönderilenler şunlardır: iOS’un ya da macOS’un uygulamaya verdiği tanılama raporları – çökmeler ve donmalar, olağan dışı yüksek işlemci ya da diske yazma yükü ve yavaş açılışlar hakkında, her biri koddaki yer, uygulama ve sistem sürümü ve cihaz modeliyle –, her gün uygulamanın kaç kez ve hangi nedenle sonlandırıldığı, uygulamanın ne zaman açıldığı ve ne kadar süre ön planda kaldığı, hangi ekranların açıldığı ve hangi işlevlerin kullanıldığı, örneğin “kayıt başlatıldı” ya da “rapor oluşturuldu”. Görevlerin, kayıtların, sürelerin, notların ve adların asla gönderilmez.",
-              "SimpleTime bunun için cihazında hiçbir şey saklamaz, bir tanımlayıcı bile. Gönderim sırasında IP adresin kaçınılmaz olarak aktarılır. Sunucumuz bundan yalnızca ülkeyi çıkarır ve sistem sürümü ile cihaz modeliyle birlikte yalnızca bir gün geçerli olan bir tanımlayıcı oluşturur: rastgele bir günlük anahtarla hesaplanan bir hash; sunucu bu anahtarı en geç iki gün sonra siler. Ardından tanımlayıcı artık bir IP adresiyle ilişkilendirilemez. IP adresinin kendisini saklamayız. Böylece bir günde kaç cihazın SimpleTime kullandığını görürüz – seni tanıyamaz ya da günden güne takip edemeyiz.",
-              "Hukuki dayanak, kararlı ve hatasız bir uygulamaya ve hangi işlevlere ihtiyaç duyulduğunu bilmeye yönelik meşru menfaatimizdir (GDPR m. 6/1-f). İstediğin an itiraz edebilirsin: Ayarlar › Gizlilik › Genel bakış ve izinler bölümünde “Çökme raporlarını ve istatistikleri gönder” seçeneğini kapat; bundan sonra uygulama hiçbir şey göndermez. Seçimin “Tüm verileri sil” sonrasında da korunur.",
+              "Hataları hızla bulmak ve SimpleTime’ı iyileştirmek için uygulama, kendi analiz hizmetimiz Atriya’ya anonim çökme raporları ve kullanım istatistikleri gönderir. Gönderilenler şunlardır: iOS’un ya da macOS’un uygulamaya verdiği tanılama raporları – çökmeler ve donmalar, olağan dışı yüksek işlemci ya da diske yazma yükü ve yavaş açılışlar hakkında, her biri koddaki yer, uygulama ve sistem sürümü ve aygıt modeliyle –, her gün uygulamanın kaç kez ve hangi nedenle sonlandırıldığı, uygulamanın ne zaman açıldığı ve ne kadar süre ön planda kaldığı, hangi ekranların açıldığı ve hangi işlevlerin kullanıldığı, örneğin “kayıt başlatıldı” ya da “rapor oluşturuldu”. Görevlerin, kayıtların, sürelerin, notların ve adların asla gönderilmez.",
+              "SimpleTime bunun için aygıtında hiçbir şey saklamaz, bir tanımlayıcı bile. Gönderim sırasında IP adresin kaçınılmaz olarak aktarılır. Sunucumuz bundan yalnızca ülkeyi çıkarır ve sistem sürümü ile aygıt modeliyle birlikte yalnızca bir gün geçerli olan bir tanımlayıcı oluşturur: rastgele bir günlük anahtarla hesaplanan bir hash; sunucu bu anahtarı en geç iki gün sonra siler. Ardından tanımlayıcı artık bir IP adresiyle ilişkilendirilemez. IP adresinin kendisini saklamayız. Böylece bir günde kaç aygıtın SimpleTime kullandığını görürüz – seni tanıyamaz ya da günden güne takip edemeyiz.",
+              "Hukuki dayanak, kararlı ve hatasız bir uygulamaya ve hangi işlevlere ihtiyaç duyulduğunu bilmeye yönelik meşru menfaatimizdir (GDPR m. 6/1-f). İstediğin an itiraz edebilirsin: Ayarlar › Gizlilik › Genel bakış ve izinler › Kullanım istatistikleri bölümünde “Çökme raporlarını ve istatistikleri gönder” seçeneğini kapat; bundan sonra uygulama hiçbir şey göndermez. SimpleTime 5.2 ve önceki sürümlerde bu seçenek doğrudan Genel bakış ve izinler bölümündedir. Seçimin “Tüm verileri sil” sonrasında da korunur.",
               "Atriya’yı kendimiz işletiyoruz. Sunucu, IONOS SE, Elgendorfer Str. 57, 56410 Montabaur, Almanya bünyesinde, Avrupa Birliği’ndeki bir veri merkezinde barındırılır; IONOS verileri bizim adımıza işler. Verileri yalnızca toplu olarak değerlendiririz ve kimseyle paylaşmayız. Günlük anahtar silindikten sonra veriler anonimdir; onları sabit bir süre olmadan saklarız.",
-              "Bundan bağımsız olarak, cihazının analiz verilerini uygulama geliştiricileriyle paylaşmasına izin verdiysen (iOS’ta Ayarlar › Gizlilik ve Güvenlik › Analizler ve İyileştirmeler), Apple bize seni tanımlamayan çökme raporları ve istatistikler sağlar."
+              "Bundan bağımsız olarak, aygıtının analiz verilerini uygulama geliştiricileriyle paylaşmasına izin verdiysen (iOS’ta Ayarlar › Gizlilik ve Güvenlik › Analizler ve İyileştirmeler), Apple bize seni tanımlamayan çökme raporları ve istatistikler sağlar."
             ]
           },
           {
@@ -1061,8 +1061,8 @@
             "title": "Satın almalar",
             "paragraphs": [
               "SimpleTime Pro, App Store üzerinden satın alınır. Ödemeyi ve aboneliği Apple yürütür; ödeme bilgilerini hiçbir zaman almayız. Giriş yapmadıysan uygulama App Store’a yalnızca Pro’nun etkin olup olmadığını sorar ve Apple’dan kişisel veri içermeyen satış raporları alırız.",
-              "LaCodea ID ile giriş yaptıysan bir satın alma hesabına ait olur. Satın alma sırasında SimpleTime hesabının tanımlayıcısını Apple’a iletir ve uygulama satın almalarını LaCodea ID’ye bildirir – ürün, satın alma tarihi, süre, fiyat, para birimi ve ülke bilgilerini içeren, Apple tarafından imzalanmış işlemi. Buna, işlemin senin cihazından geldiğinin doğrulanabilmesi için Apple’ın bu amaçla sağladığı bir cihaz tanımlayıcısı ile cihazının türü ve modeli (örneğin “iPhone 17 Pro” olarak gösterilen “iPhone18,1”) eklenir – adı ise asla eklenmez. LaCodea ID her bildirimi Apple’da doğrular ve Apple’dan yenilemeler, iptaller ve geri ödemeler hakkında bildirimler alır. Böylece LaCodea ID’nin “Abonelikler” sayfası hangi aboneliklerin olduğunu gösterir – LaCodea’nın her uygulamasında ve account.lacodea.com’da.",
-              "Bir abonelik yalnızca, abone olurken kullandığın Apple Hesabı ile oturum açılmış bir cihazda değiştirilebilir ya da iptal edilebilir. Bunun nerede olduğunu bilmen için LaCodea ID, her satın alma için SimpleTime’ın onu bildirdiği cihazları saklar: tür ve model, satın almanın orada Aile Paylaşımı’ndan gelip gelmediği ve cihazın onu ilk ve son ne zaman bildirdiği – Apple’ın cihaz tanımlayıcısı ise yalnızca “bu cihaz”ı tanımak için bir hash değeri olarak. Bu cihazları sana “Abonelikler” sayfası ve SimpleTime’ın Pro sayfası gösterir. Bu bilgiler satın almayla birlikte ve en geç cihazın son bildiriminden 13 ay sonra silinir. Hukuki dayanak GDPR m. 6/1-b hükmüdür.",
+              "LaCodea ID ile giriş yaptıysan bir satın alma hesabına ait olur. Satın alma sırasında SimpleTime hesabının tanımlayıcısını Apple’a iletir ve uygulama satın almalarını LaCodea ID’ye bildirir – ürün, satın alma tarihi, süre, fiyat, para birimi ve ülke bilgilerini içeren, Apple tarafından imzalanmış işlemi. Buna, işlemin senin aygıtından geldiğinin doğrulanabilmesi için Apple’ın bu amaçla sağladığı bir aygıt tanımlayıcısı ile aygıtının türü ve modeli (örneğin “iPhone 17 Pro” olarak gösterilen “iPhone18,1”) eklenir – adı ise asla eklenmez. LaCodea ID her bildirimi Apple’da doğrular ve Apple’dan yenilemeler, iptaller ve geri ödemeler hakkında bildirimler alır. Böylece LaCodea ID’nin “Abonelikler” sayfası hangi aboneliklerin olduğunu gösterir – LaCodea’nın her uygulamasında ve account.lacodea.com’da.",
+              "Bir abonelik yalnızca, abone olurken kullandığın Apple Hesabı ile oturum açılmış bir aygıtta değiştirilebilir ya da iptal edilebilir. Bunun nerede olduğunu bilmen için LaCodea ID, her satın alma için SimpleTime’ın onu bildirdiği aygıtları saklar: tür ve model, satın almanın orada Aile Paylaşımı’ndan gelip gelmediği ve aygıtın onu ilk ve son ne zaman bildirdiği – Apple’ın aygıt tanımlayıcısı ise yalnızca “bu aygıt”ı tanımak için bir hash değeri olarak. Bu aygıtları sana “Abonelikler” sayfası ve SimpleTime’ın Pro sayfası gösterir. Bu bilgiler satın almayla birlikte ve en geç aygıtın son bildiriminden 13 ay sonra silinir. Hukuki dayanak GDPR m. 6/1-b hükmüdür.",
               "Apple’daki bir satın almanın tanımlayıcısını son durumuyla birlikte en fazla 13 ay saklarız; hesabın silindikten sonra da – ama artık hesabınla bağlantısı olmadan. Böylece aynı satın almayla ilgili daha eski bildirimleri tanıyabiliriz."
             ]
           },
@@ -1075,13 +1075,13 @@
           {
             "title": "Dışa aktarma ve paylaşma",
             "paragraphs": [
-              "CSV dosyaları, PDF raporlar, yedekler ve görseller cihazında oluşturulur. Nereye gideceklerine sen karar verirsin – paylaşma menüsünde ya da bir yedekleme planıyla."
+              "CSV dosyaları, PDF raporlar, yedekler ve görseller aygıtında oluşturulur. Nereye gideceklerine sen karar verirsin – paylaşma menüsünde ya da bir yedekleme planıyla."
             ]
           },
           {
             "title": "Verilerinin silinmesi",
             "paragraphs": [
-              "Uygulamanın ayarlarında Gizlilik › Tüm verileri sil bölümünden SimpleTime’ın kaydettiği her şeyi tek seferde kaldırırsın – bu cihazda, iCloud’da, LaCodea ID üzerinden eşzamanlamada sunucuda, nerede olurlarsa olsunlar planlarının yedeklerini, iCloud Drive’daki eski yedekleri ve SimpleTime’ın takvimlerine eklediği etkinlikleri; silme işlemi iCloud üzerinden diğer cihazlarına da ulaşır. LaCodea ID üzerinden eşzamanlamada diğer cihazlarındaki veriler yerinde kalır – onları orada da aynı şekilde silersin. Anonim istatistikler hiçbir cihazla ilişkilendirilemediği için hedefli olarak silinemez. Uygulamayı silersen verileri o cihazdan kaybolur. LaCodea ID’deki hesabın bundan etkilenmez; onu hesabının sayfasında silebilirsin."
+              "Uygulamanın ayarlarında Gizlilik › Tüm verileri sil bölümünden SimpleTime’ın kaydettiği her şeyi tek seferde kaldırırsın – bu aygıtta, iCloud’da, LaCodea ID üzerinden eşzamanlamada sunucuda, nerede olurlarsa olsunlar planlarının yedeklerini, iCloud Drive’daki eski yedekleri ve SimpleTime’ın takvimlerine eklediği etkinlikleri; silme işlemi iCloud üzerinden diğer aygıtlarına da ulaşır. LaCodea ID üzerinden eşzamanlamada diğer aygıtlarındaki veriler yerinde kalır – onları orada da aynı şekilde silersin. Anonim istatistikler hiçbir aygıtla ilişkilendirilemediği için hedefli olarak silinemez. Uygulamayı silersen verileri o aygıttan kaybolur. LaCodea ID’deki hesabın bundan etkilenmez; onu hesabının sayfasında silebilirsin."
             ]
           }
         ]
@@ -1105,23 +1105,23 @@
           {
             "title": "Çerezler ve yerel depolama",
             "paragraphs": [
-              "Çerez yerleştirmiyoruz. Cloudflare bazı durumlarda insanları botlardan ayırt etmek için teknik olarak gerekli bir çerez (__cf_bm) yerleştirebilir; bu çerez takip için kullanılmaz. Açık ve koyu görünüm arasında geçiş yaparsan tarayıcın bu tercihi kendi yerel depolamasında saklar – bu bilgi cihazından hiç çıkmaz. SSS sayfasındaki arama tamamen tarayıcında çalışır."
+              "Çerez yerleştirmiyoruz. Cloudflare bazı durumlarda insanları botlardan ayırt etmek için teknik olarak gerekli bir çerez (__cf_bm) yerleştirebilir; bu çerez takip için kullanılmaz. Açık ve koyu görünüm arasında geçiş yaparsan tarayıcın bu tercihi kendi yerel depolamasında saklar – bu bilgi aygıtından hiç çıkmaz. SSS sayfasındaki arama tamamen tarayıcında çalışır."
             ]
           },
           {
             "title": "Atriya ile ziyaretçi istatistikleri",
             "paragraphs": [
               "Hangi sayfaların okunduğunu ve ziyaretçilerin nereden geldiğini görmek için kendi işlettiğimiz bir analiz hizmeti olan Atriya'yı kullanırız. Atriya tarayıcında hiçbir şey saklamaz ve oradan hiçbir şey okumaz – çerez yok, yerel depolama yok – ve ziyaretini kayda almaz.",
-              "Bir sayfayı açtığında tarayıcın bunun için intern.atriya.io'dan küçük bir betik yükler. Açılan sayfa, geldiğin sayfa, bağlantıdaki kampanya bilgileri (UTM parametreleri), hangi öğelere tıkladığın, sayfayı ne kadar kaydırdığın, yüklenme süreleri ve teknik hatalar iletilir. IP adresinden ülkeyi ve şehri, tarayıcının kimliğinden (user agent) cihaz türünü, tarayıcıyı ve işletim sistemini belirleriz.",
+              "Bir sayfayı açtığında tarayıcın bunun için intern.atriya.io'dan küçük bir betik yükler. Açılan sayfa, geldiğin sayfa, bağlantıdaki kampanya bilgileri (UTM parametreleri), hangi öğelere tıkladığın, sayfayı ne kadar kaydırdığın, yüklenme süreleri ve teknik hatalar iletilir. IP adresinden ülkeyi ve şehri, tarayıcının kimliğinden (user agent) aygıt türünü, tarayıcıyı ve işletim sistemini belirleriz.",
               "Seni tanımadan ziyaretleri sayabilmek için Atriya; IP adresi, tarayıcı kimliği ve rastgele bir günlük anahtardan yalnızca bir gün geçerli olan bir tanımlayıcı oluşturur. Ardından günlük anahtar silinir ve tanımlayıcı artık ne seninle ne de bir IP adresiyle ilişkilendirilebilir. IP adresinin kendisini saklamayız.",
               "Sunucu, Avrupa Birliği'ndeki bir veri merkezinde IONOS SE, Elgendorfer Str. 57, 56410 Montabaur, Almanya bünyesinde bulunur; IONOS verileri bizim adımıza işler. Verileri yalnızca toplu olarak değerlendiririz ve kimseyle paylaşmayız. Günlük anahtar silindikten sonra istatistikler anonimdir; bunları belirli bir süre sınırı olmadan saklarız.",
-              "Hukuki dayanak, web sitesini iyileştirmeye yönelik meşru menfaatimizdir (GDPR m. 6/1-f). Cihazına hiçbir şey kaydedilmediği ve cihazından hiçbir şey okunmadığı için onay gerekmez (§ 25 TDDDG). Sayılmak istemiyorsan tarayıcında Do Not Track veya Global Privacy Control'ü aç; o zaman Atriya hiçbir şey kaydetmez."
+              "Hukuki dayanak, web sitesini iyileştirmeye yönelik meşru menfaatimizdir (GDPR m. 6/1-f). Aygıtına hiçbir şey kaydedilmediği ve aygıtından hiçbir şey okunmadığı için onay gerekmez (§ 25 TDDDG). Sayılmak istemiyorsan tarayıcında Do Not Track veya Global Privacy Control'ü aç; o zaman Atriya hiçbir şey kaydetmez."
             ]
           },
           {
             "title": "Uygulamaya giden bağlantılar",
             "paragraphs": [
-              "simple-time.app/app/ altındaki adresler – örneğin SimpleTime’ın takvimine eklediği bir etkinlikteki bağlantı – uygulama yüklüyse SimpleTime’ı doğru yerde açar. Uygulamanın bu tür bağlantıları açıp açamayacağını cihazın, bu web sitesinde bulunan ve Apple’ın alıp cihaza ilettiği bir dosyadan öğrenir; bu sırada senin hakkında hiçbir şey öğrenmeyiz. Uygulama yoksa web sitesi bu adreslerde bağlantının nereye gittiğini açıklayan bir sayfa gösterir. Atriya orada ziyaret saymaz, çünkü adres bir kaydın kimliğini içerebilir."
+              "simple-time.app/app/ altındaki adresler – örneğin SimpleTime’ın takvimine eklediği bir etkinlikteki bağlantı – uygulama yüklüyse SimpleTime’ı doğru yerde açar. Uygulamanın bu tür bağlantıları açıp açamayacağını aygıtın, bu web sitesinde bulunan ve Apple’ın alıp aygıta ilettiği bir dosyadan öğrenir; bu sırada senin hakkında hiçbir şey öğrenmeyiz. Uygulama yoksa web sitesi bu adreslerde bağlantının nereye gittiğini açıklayan bir sayfa gösterir. Atriya orada ziyaret saymaz, çünkü adres bir kaydın kimliğini içerebilir."
             ]
           },
           {
